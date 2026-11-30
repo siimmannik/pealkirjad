@@ -1,0 +1,238 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T04:58:46+00:00",
+ "label": "Esmaspäev, 30. november 2026",
+ "questions": [
+  {
+   "cat": "sise",
+   "explain": "Teine Tartumaa uisuväli on Lähtel, kus jäämeister Valeeri Rubeika sõnul oli viie päevaga jääd umbes 5 cm. Tartu raekoja platsil avati liuväli seitsmendat aastat järjest.",
+   "lat": 58.4892,
+   "lon": 26.6703,
+   "place": "Lähte",
+   "prompt": "Tartumaal avati esimesel advendil uisuhooaeg kahes kohas: Tartu raekoja platsil ja ühes alevikus, kus uisuväli valmib juba neljandat hooaega ja selle jäätamiseks kulus üle 50 kuupmeetri vee. Millises alevikus see uisuväli asub? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610210104/tartumaal-avatakse-puhapaeval-uisuhooaeg"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Võlts oli «Sõrmuste isanda» maratoni pealkiri. Päris lood: prints Williami ootamatu visiit Downing Streetile tekitas spekulatsioone kuningas Charles III troonist loobumise üle ning Nvidia juht Jensen Huang vabandas töötajate ees ja teatas, et käib teraapias.",
+   "options": [
+    "Kas Charles III valmistub troonist loobuma? Prints Williami visiit tekitas küsimusi",
+    "Tallinna kino korraldab jõuluööl üheksa tundi kestva «Sõrmuste isanda» maratoni",
+    "Tehnoloogiajuht Jensen Huang palus salasuhete pärast vabandust ja teatas, et läks teraapiasse"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "Elu24",
+   "type": "fake",
+   "url": "https://elu24.postimees.ee/8591401/kas-charles-iii-valmistub-troonist-loobuma-prints-williami-visiit-tekitas-kusimusi"
+  },
+  {
+   "answer": 2,
+   "cat": "valis",
+   "explain": "Nii ütles Ljubljana uus linnapea Luka Mesec (Levica), kes võitis 29. novembri teise vooru esialgsetel andmetel 51,45 protsendiga häältest ja lõpetas Zoran Jankovići 20-aastase ametiaja. Tsitaat on tõlgitud sloveeni keelest.",
+   "options": [
+    "Zoran Janković",
+    "Robert Golob",
+    "Luka Mesec",
+    "Janez Janša"
+   ],
+   "quote": "Eelkõige tean, et linnapeaks olemine on raske töö.",
+   "src": "RTV SLO",
+   "type": "who",
+   "url": "https://www.rtvslo.si/slovenija/lokalne-volitve-2026/mestne-obcine/ljubljana/ljubljana-je-po-dvajsetih-letih-dobila-novega-zupana-vodil-jo-bo-luka-mesec/801676"
+  },
+  {
+   "answer": 1,
+   "cat": "sport",
+   "explain": "Endine koondise peatreener Heino Enden kommenteeris Eesti korvpallikoondise 73:81 kaotust Prantsusmaale MM-valiksarjas: häid viskajaid on, aga puudub mängu looja ning puudu jääb ka Kotsarist. Esmaspäeval kohtub Eesti Soomega.",
+   "headline": "Enden: meil on häid ___, aga ei ole teravuste loojat",
+   "options": [
+    "kaitsjaid",
+    "viskajaid",
+    "lauavõitlejaid",
+    "tsentreid"
+   ],
+   "src": "ERR",
+   "type": "blank",
+   "url": "https://sport.err.ee/1610210611/enden-meil-on-haid-viskajaid-aga-ei-ole-teravuste-loojat"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Nii kirjutas reedel Instagrami loos endine Vanilla Ninja liige Katrin Siska, kes töötab Portugalis kinnisvaramaaklerina ja läks hiljuti 19 aasta järel lahku elukaaslasest Kristjan Varikust.",
+   "options": [
+    "Lenna Kuurmaa",
+    "Katrin Siska",
+    "Piret Järvis",
+    "Triinu Kivilaan"
+   ],
+   "quote": "Istun siin ja mõtlen, kuidas rikkaks saada.",
+   "src": "Elu24",
+   "type": "who",
+   "url": "https://elu24.postimees.ee/8591790/hiljuti-elukaaslasest-lahku-lainud-katrin-siska-teised-motlevad-minu-suhtest-aga-mina-motlen-rikkaks-saamisest"
+  },
+  {
+   "answer": 0,
+   "cat": "majandus",
+   "explain": "Võlts oli kaubanduskeskuste pealkiri. Päris lood: «AK. Nädal» kirjutas Eesti spaabuumist (Peipsi ääres avatud Kurro loodusspaa on näiteks 80% ulatuses broneeritud) ning Eesti Panga andmetel kulutavad eestlased alates suve teisest poolest välismaistes veebikaubamajades kuus 5–6 miljonit eurot vähem.",
+   "options": [
+    "Kaubanduskeskused jäävad detsembri reedetel lahti südaööni",
+    "Spaabuum Eestis: kas kõigile jagub kliente?",
+    "Jõulukinkide soetamine Hiinast on vähenenud"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://www.err.ee/1610210500/spaabuum-eestis-kas-koigile-jagub-kliente"
+  },
+  {
+   "answer": 340000,
+   "cat": "valis",
+   "decimals": 0,
+   "explain": "LSM-i andmetel puudutab muudatus enam kui 340 000 eID-kaardi omanikku. LVRTC hoiatab petturite eest: e-posti ega SMS-i teel kedagi midagi uuendama ei kutsuta.",
+   "max": 3000000,
+   "min": 20000,
+   "prompt": "Lätis kaotab detsembris suur hulk eID-kaardi omanikke võimaluse anda kaardiga kvalifitseeritud e-allkirja: nende allkirjad tühistatakse järk-järgult 1.–9. detsembrini ja asemele pakutakse kaugallkirja. Rohkem kui mitut eID-kaardi omanikku muudatus puudutab?",
+   "src": "LSM",
+   "type": "number",
+   "unit": "kaardiomanikku",
+   "url": "https://eng.lsm.lv/article/society/society/27.11.2026-e-signature-update-expected-in-december-call-not-to-fall-for-scams.a673702/"
+  },
+  {
+   "cat": "kultuur",
+   "explain": "Muusikal esietendus Narva Rugodivi kultuurimajas; laval on umbes 120 näitlejat kultuurimaja 12 laulu- ja tantsukollektiivist. Muusikaline juht on Maria Avin.",
+   "lat": 59.3772,
+   "lon": 28.196,
+   "place": "Narva (Rugodivi kultuurimaja)",
+   "prompt": "Laupäeval esietendus umbes 120 osatäitjaga eestikeelne muusikal «Tule otsima», mis põhineb kohalikel legendidel: Setu kaluriküla noormees saadetakse pruuti otsima, teel kiusavad teda Peipsi näkid ning sihtkohas kohtab ta Rootsi kuningat. Millises linnas muusikal esietendus? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610210038/narvas-esietendus-kohalikel-legendidel-pohinev-muusikal"
+  },
+  {
+   "answer": 3,
+   "cat": "valis",
+   "explain": "Jyväskylä ülikooli turvalisuse ja strateegilise analüüsi magistriõppe sisseastumiskatse tehakse vähemalt järgmisel kevadel paberil, sest tehisaru tuleb enamiku küsimustega hästi toime. Yle küsis 30 kõrgkoolilt, teised paberile naasta ei plaani. Pealkiri on tõlgitud soome keelest.",
+   "headline": "___ tekitab koolides palju muret: ühes Jyväskylä ülikooli sisseastumiskatses minnakse üle pliiatsile ja paberile",
+   "options": [
+    "Koolikiusamine",
+    "Ekraaniaeg",
+    "Nutitelefon",
+    "Tehisaru"
+   ],
+   "src": "Yle",
+   "type": "blank",
+   "url": "https://yle.fi/a/74-20259126"
+  },
+  {
+   "answer": 0,
+   "cat": "kultuur",
+   "explain": "Nii ütles muusik Koit Toome saates «Hommik Anuga», võrreldes tänast muusikamaailma metsikute 1990. aastatega. Saates oli ka Karl-Erik Taukar, kellega koos andis Toome sel nädalal välja jõululaulu.",
+   "options": [
+    "Koit Toome",
+    "Ott Lepland",
+    "Karl-Erik Taukar",
+    "Jüri Pootsmann"
+   ],
+   "quote": "Enam ei ole nii, et artistid ronivad purjus peaga lavale.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://eeter.err.ee/1610210368/koit-toome-enam-ei-ole-nii-et-artistid-ronivad-purjus-peaga-lavale"
+  },
+  {
+   "answer": 2,
+   "cat": "meelelahutus",
+   "explain": "Kanal 2 sarja «Reeturid» finaali vaadati pühapäeval ühiselt Ülemiste keskuse Apollo kinos, kohal olid mängijad, saatejuht Urmas Vaino ja fännid. Võitjateks tulid kaks ustavat.",
+   "headline": "Selgus majas! Sarja «Reeturid» võitsid kaks ___: kuhu läheb nende võiduraha?",
+   "options": [
+    "sõpra",
+    "naist",
+    "ustavat",
+    "reeturit"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8592209/fotod-selgus-majas-sarja-reeturid-voitsid-kaks-ustavat-kuhu-laheb-nende-voiduraha"
+  },
+  {
+   "answer": 300,
+   "cat": "sise",
+   "decimals": 0,
+   "explain": "Talvevalgustus on ligikaudu 300 kohas; suurem osa süüdati esimeseks advendiks, ülejäänud hiljemalt teiseks. Suurematele teedele lisandus umbes 700 uut mastikaunistust.",
+   "max": 3000,
+   "min": 20,
+   "prompt": "Tallinn süütas esimese advendi puhul talvevalgustused: suurematele teedele lisandusid uued mastikaunistused ja tagasi tulid ka mullu lisatud valguskettide paigad. Linna 2026. aasta eelarves on selleks 700 000 eurot. Ligikaudu mitmes kohas üle linna talvevalgustus põleb?",
+   "src": "ERR",
+   "type": "number",
+   "unit": "kohas",
+   "url": "https://www.err.ee/1610210455/galerii-tallinn-suutas-esimese-advendi-puhul-talvevalgustused"
+  },
+  {
+   "answer": 2,
+   "cat": "valis",
+   "explain": "Võlts oli Singapuri jõulumuusika pealkiri. Päris lood: Al Jazeera andmetel jõudis Kreeta saarele 48 tunniga üle 1000 päästetud migrandi ning India Kongressipartei süüdistab Metat sisu tsenseerimises (Meta sõnul järgib see India IT-seadusi).",
+   "options": [
+    "Kreeka ranniku lähedalt päästeti üle 1000 migrandi",
+    "Miks protesteerib India peamine opositsioonipartei Meta vastu?",
+    "Singapur piirab kaubanduskeskustes jõulumuusika valjust"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts. Pealkirjad on tõlgitud.",
+   "src": "Al Jazeera",
+   "type": "fake",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast"
+  },
+  {
+   "cat": "sise",
+   "explain": "Esimene advendiküünal süüdati Pirita kloostri juures. Raekoja platsil süütasid küünla linnapea Peeter Raudsepp ja praost Jaak Aus; advendi algust tähistati ka Pärnus, Tartus ja Kuressaares.",
+   "lat": 59.4667,
+   "lon": 24.8361,
+   "place": "Pirita klooster",
+   "prompt": "Esimese advendi õhtul süüdati üle Eesti advendiküünlaid. Ühe Tallinna keskaegse kloostri juures süüdati nelja advendiküünla esimene ning kloostri nimel kõneles Ott Rätsep. Millise kloostri juures see toimus? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610210578/ule-eesti-suudati-advendikuunlad"
+  },
+  {
+   "answer": 1,
+   "cat": "sport",
+   "explain": "Võlts oli jalgpalliliidu pealkiri. Päris lood: Tuuli Tomingas sai Kontiolahti MK-etapi sprindis kümnenda koha ning kurlingupaar Karoliine Kaare ja Harri Lill võitsid Praha turniiri kaotuseta, alistades finaalis Tšehhi paari 9:3.",
+   "options": [
+    "Tuuli Tomingas sprintis Kontiolahtis kümnendaks",
+    "Jalgpalliliit plaanib Premium liiga hooaja alguse aprilli keskele lükata",
+    "Kaare ja Lill võitsid ühtki matši kaotamata Praha MK-etapi"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://sport.err.ee/1610210551/kaare-ja-lill-voitsid-uhtki-matsi-kaotamata-praha-mk-etapi"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Londoni Harley Streeti ilukirurg dr Julian De Silva hindas kõigi seitsme Bondi näitleja näojooni kuldlõike põhjal; seitsmendaks Bondiks kuulutati hiljuti Robert Pattinson.",
+   "headline": "Kes on tõeline 007 iluikoon? Londoni ilukirurg pani Bondi kehastajad ___ järgi pingeritta",
+   "options": [
+    "fännide hääletuse",
+    "kuldlõike",
+    "kassatulu",
+    "Instagrami jälgijate"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8588523/kes-on-toeline-007-iluikoon-londoni-ilukirurg-pani-bondi-kehastajad-kuldloike-jargi-pingeritta"
+  }
+ ],
+ "source": "ERR, Elu24, Yle, Al Jazeera, LSM, RTV SLO",
+ "ticker": [
+  "Ravimiamet hoiatab internetis müüdavate peptiidide eest",
+  "Uuring: õhureostus ja rohealade vähesus suurendavad südamehaiguste riski",
+  "Pajur pälvis Hiina maanteeratturite profiliiga üldarvestuses teise koha",
+  "Unibet hokiliigas teenisid võidud HC Vipers ja SK Viru Sputnik",
+  "Ülevaade. Eesti nüüdismuusika leidis Huddersfieldis oma kuulajad",
+  "Reimo Sagor: kultuurivaldkonna probleeme on eiratud aastakümneid",
+  "Sulgemise eel on liikluskoormus kagupiiril veidi tõusnud",
+  "Rehemaa: Alvar Johannes Alevi uisusõit oli väga kõrgest klassist"
+ ]
+}
