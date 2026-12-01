@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T04:55:29+00:00",
+  "label": "Teisipäev, 1. detsember 2026",
+  "questions": [
+    {
+      "cat": "kultuur",
+      "explain": "Niguliste muuseumi kümnenda Shishi jõulukuuse oksi ehivad tänavu kaisuloomad; mullu kaunistasid kuuske maiustused ja desserdid. Avapäeval käis muuseumis üle 2200 inimese.",
+      "lat": 59.4359,
+      "lon": 24.7425,
+      "place": "Niguliste muuseum, Tallinn",
+      "prompt": "Ühes Tallinna vanalinna keskaegses kirikuhoones tegutsevas muuseumis süüdati 29. novembril tuled kümnendal Shishi kujundatud jõulukuusel, mida kaunistavad tänavu kaisuloomad – kaelkirjakud, lõvid, tiigrid, pingviinid jt. Avapäeval käis seal üle 2200 inimese. Millises muuseumis? Märgi koht kaardil.",
+      "src": "ERR",
+      "type": "map",
+      "url": "https://kultuur.err.ee/1610211187/pildid-niguliste-muuseumi-joulukuuske-kaunistavad-tanavu-kaisuloomad"
+    },
+    {
+      "answer": 3000,
+      "cat": "meelelahutus",
+      "decimals": 0,
+      "explain": "Saate pealkiri ütleb kõik: „Viimane sisulooja, kes metsast lahkub, võidab 3000 eurot”. Teise hooaja avapidu peeti 29. novembril Tallinnas Erinevate Tubade Klubis.",
+      "max": 50000,
+      "min": 100,
+      "prompt": "Pühapäeval tutvustati avapeoga teist hooaega ellujäämissaatest, kus sisuloojad saadetakse metsa ning äikesetormid ja napp toidumoon on lubatud. Kui suure summa võidab sisulooja, kes metsast viimasena lahkub?",
+      "src": "Elu24",
+      "type": "number",
+      "unit": "eurot",
+      "url": "https://elu24.postimees.ee/8592073/galerii-avapeost-sisuloojad-saadeti-3000-euro-nimel-metsa-uus-hooaeg-lubab-aikest-ja-reetmisi"
+    },
+    {
+      "answer": 2,
+      "cat": "valis",
+      "explain": "Nii ütles Ühendkuningriigi peaminister Andy Burnham, kelle sõnul võib tehisintellekt juba suuta inimeste kontrollivõimest välja murda. Tsitaat on tõlgitud soome keelest.",
+      "options": [
+        "Friedrich Merz",
+        "Emmanuel Macron",
+        "Andy Burnham",
+        "Keir Starmer"
+      ],
+      "quote": "Suure küberrünnaku taga on tehisintellekt.",
+      "src": "Yle",
+      "type": "who",
+      "url": "https://yle.fi/a/74-20259819"
+    },
+    {
+      "answer": 1,
+      "cat": "sise",
+      "explain": "Nii ütles president Ülle Madise esmaspäeval riigikogu valimisi välja kuulutades. Valimispäev on 7. märtsil 2027, eelhääletamine algab 1. märtsil.",
+      "options": [
+        "Lauri Hussar",
+        "Ülle Madise",
+        "Kristen Michal",
+        "Alar Karis"
+      ],
+      "quote": "Teinekord on riigikogus austava arutelu asemel monoloogide paraad.",
+      "src": "ERR",
+      "type": "who",
+      "url": "https://www.err.ee/1610211277/madise-teinekord-on-riigikogus-austava-arutelu-asemel-monoloogide-paraad"
+    },
+    {
+      "answer": 1,
+      "cat": "valis",
+      "explain": "Ziepniekalnsi asumi Dižozolu tänava elanikud on pahased, et neilt küsitakse parkimistasu tänaval, mis on nii auklik, et mõned katavad auke vaipadega (LTV saade „4. studija”). Pealkiri on tõlgitud inglise keelest.",
+      "headline": "Riia elanikud on nördinud parkimistasude pärast ___ tänaval",
+      "options": [
+        "kitsal",
+        "auklikul",
+        "valgustamata",
+        "mudasel"
+      ],
+      "src": "LSM",
+      "type": "blank",
+      "url": "https://eng.lsm.lv/article/economy/transport/30.11.2026-riga-residents-outraged-about-parking-fees-on-pothole-rich-street.a673967/"
+    },
+    {
+      "answer": 2,
+      "cat": "sport",
+      "explain": "Võrkpalliliidu plaan oli välja mõeldud. Päris lood: TalTechi naiskond jätkab geimigi loovutamata ja tõusis liidriks ning sulgpallur Kristin Kuuba teenis Saksamaa Bundesligas neli võitu.",
+      "options": [
+        "TalTechi naiskond jätkab geimigi loovutamata ning tõusis liidriks",
+        "Kristin Kuuba teenis Saksamaa Bundesligas neli võitu",
+        "Võrkpalliliit plaanib Eesti karikavõistlustele tuua välismeeskonnad"
+      ],
+      "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+      "src": "ERR",
+      "type": "fake",
+      "url": "https://sport.err.ee/1610211409/kristin-kuuba-teenis-saksamaa-bundesligas-neli-voitu"
+    },
+    {
+      "answer": 2,
+      "cat": "meelelahutus",
+      "explain": "„Taas Mr Bean!” – Briti koomik Rowan Atkinson naaseb publiku ette oma legendaarsete rollidega.",
+      "headline": "Rowan Atkinson naaseb legendaarsete ___ publiku ette",
+      "options": [
+        "sketšidega",
+        "kostüümidega",
+        "rollidega",
+        "kaaslastega"
+      ],
+      "src": "Elu24",
+      "type": "blank",
+      "url": "https://elu24.postimees.ee/8592697/taas-mr-bean-rowan-atkinson-naaseb-legendaarsete-rollidega-publiku-ette"
+    },
+    {
+      "cat": "sise",
+      "explain": "Ministeerium soovib ühendada Valga riigigümnaasiumi Valgamaa kutseõppekeskusega – juba teist korda mõne aasta jooksul – ning kohalike vastuseis on tugev.",
+      "lat": 57.7769,
+      "lon": 26.0473,
+      "place": "Valga",
+      "prompt": "Haridus- ja teadusministeerium soovib juba teist korda paari aasta jooksul ühendada ühe Lõuna-Eesti piirilinna riigigümnaasiumi maakonna kutseõppekeskusega. Kohapeal on vastuseis tugev. Millise linna riigigümnaasiumiga on tegu? Märgi linn kaardil.",
+      "src": "ERR",
+      "type": "map",
+      "url": "https://www.err.ee/1610210512/ministeerium-soovib-uhendada-valga-riigigumnaasiumi-valgamaa-kutseoppekeskusega"
+    },
+    {
+      "answer": 0,
+      "cat": "valis",
+      "explain": "Kanada droonikeeld oli välja mõeldud. Päris lood: Boliivia saatis transpordiliitude tähtajatu streigi tõttu väed üle kogu riigi ning üheksa riiki allkirjastasid Kanada eestvedamisel loodava kaitsepanga DSRB põhikirja.",
+      "options": [
+        "Kanada keelab talvekuudel rahvusparkides droonide kasutamise",
+        "Boliivia paigutas diislihinna tõusu vastase streigi tõttu armee üle kogu riigi",
+        "Üheksa riiki allkirjastasid maailma esimese ülemaailmse kaitsepanga põhikirja"
+      ],
+      "prompt": "Üks pealkiri on välja mõeldud. Leia võlts. Pealkirjad on tõlgitud.",
+      "src": "Al Jazeera",
+      "type": "fake",
+      "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike"
+    },
+    {
+      "answer": 3,
+      "cat": "kultuur",
+      "explain": "Nii meenutas oma lapsepõlve trummar Andrus Lillepea ERR-i eetriportaalile antud intervjuus.",
+      "options": [
+        "Ott Lepland",
+        "Hendrik Sal-Saller",
+        "Toomas Rull",
+        "Andrus Lillepea"
+      ],
+      "quote": "Juba kolmeaastaselt koputasin kõike, mis ette jäi.",
+      "src": "ERR",
+      "type": "who",
+      "url": "https://eeter.err.ee/1610211073/trummar-andrus-lillepea-juba-kolmeaastaselt-koputasin-koike-mis-ette-jai"
+    },
+    {
+      "answer": 3,
+      "cat": "meelelahutus",
+      "decimals": 1,
+      "explain": "Kaamera mõõtis 97 km/h, mõõtemääramatus oli ±4 km/h, seega jäi kirja 93 km/h ehk 3 km/h ületamine. Suvel tõstetud sekkumiskünnis Vilo juhtumile ei kehtinud.",
+      "max": 50,
+      "min": 0.5,
+      "prompt": "Teadlane Jaak Vilo jagas Facebookis kiiruskaamera trahviteadet: 90 km/h alas mõõdeti tema kiiruseks 97 km/h, millest arvati maha mõõtemääramatus. Mitu km/h kiiruseületamist läks trahviteatesse kirja?",
+      "src": "Elu24",
+      "type": "number",
+      "unit": "km/h",
+      "url": "https://elu24.postimees.ee/8592782/see-on-lollimaks-teadlane-jaak-vilo-trahviteatesse-laks-kirja-3-km-h-kiiruseuletamine"
+    },
+    {
+      "answer": 1,
+      "cat": "kultuur",
+      "explain": "Tallinna linnavalitsus otsustas eraldada teatrile Theatrum ühekordse 160 000 euro suuruse toetuse.",
+      "headline": "Tallinna linnavalitsus eraldab ___ ühekordse 160 000 eurose toetuse",
+      "options": [
+        "Von Krahli Teatrile",
+        "Theatrumile",
+        "Tallinna Linnateatrile",
+        "Vabale Lavale"
+      ],
+      "src": "ERR",
+      "type": "blank",
+      "url": "https://kultuur.err.ee/1610211133/tallinna-linnavalitsus-eraldab-theatrumile-uhekordse-160-000-eurose-toetuse"
+    },
+    {
+      "answer": 34,
+      "cat": "valis",
+      "decimals": 0,
+      "explain": "Uues formaadis on põhiturniiril 34 vooru senise 38 asemel. Pealkiri oli „Euroliiga uus formaat: 24 klubi, kaks konverentsi ja 34 vooru”.",
+      "max": 600,
+      "min": 5,
+      "prompt": "Korvpalli Euroliiga juhtkond tutvustas järgmisest hooajast kehtivat uut formaati: 20 klubi asemel mängib 24 ning need jagatakse kahte konverentsi. Mitu vooru on uues põhiturniiris?",
+      "src": "RTV SLO",
+      "type": "number",
+      "unit": "vooru",
+      "url": "https://www.rtvslo.si/sport/kosarka/evroliga/nov-format-evrolige-24-klubov-dve-konferenci-in-34-krogov/801806"
+    },
+    {
+      "answer": 2,
+      "cat": "meelelahutus",
+      "explain": "Telenäo sotsiaalmeediapaus oli välja mõeldud. Päris lood: Metsavana lubas enne talve veel plusskraade ning nädalaprognoos hoiatas ootamatu agressiivsuse eest.",
+      "options": [
+        "Soojad kasukad võivad oodata: Metsavana sõnul tuleb enne talve veel plusskraade",
+        "Ees võib olla ootamatut agressiivsust: suhtlemises toimub suur pööre",
+        "Tuntud telenägu loobub jõuludeks sotsiaalmeediast: tahan olla päriselt koos perega"
+      ],
+      "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+      "src": "Elu24",
+      "type": "fake",
+      "url": "https://elu24.postimees.ee/8592112/soojad-kasukad-voivad-oodata-metsavana-sonul-tuleb-enne-talve-veel-plusskraade"
+    },
+    {
+      "cat": "sise",
+      "explain": "Tartus avatud jõululinn keskendub sel aastal rohkem noortele ja koostööle nendega.",
+      "lat": 58.3804,
+      "lon": 26.7221,
+      "place": "Tartu",
+      "prompt": "Emajõe-äärses ülikoolilinnas avati jõululinn, kus on tänavu suurem fookus koostööl noortega. Millises linnas? Märgi linn kaardil.",
+      "src": "ERR",
+      "type": "map",
+      "url": "https://www.err.ee/1610211101/tartu-joululinn-keskendub-koostoole-noortega"
+    },
+    {
+      "answer": 1,
+      "cat": "kultuur",
+      "explain": "Kumu tasuta pühapäevad olid välja mõeldud. Päris lood: aasta muuseumisõbraks valiti heategevusfond Aitan Lapsi ning „GTA VI” album jõudis esimese mängumuusika kogumikuna Billboardi edetabeli tippu.",
+      "options": [
+        "Aasta muuseumisõbraks valiti heategevusfond Aitan Lapsi",
+        "Kumu kunstimuuseum on detsembri pühapäevadel kõigile tasuta",
+        "\"GTA VI\" album haaras esimese mängumuusika kogumikuna Billboardi esikoha"
+      ],
+      "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+      "src": "ERR",
+      "type": "fake",
+      "url": "https://kultuur.err.ee/1610211367/aasta-muuseumisobraks-valiti-heategevusfond-aitan-lapsi"
+    }
+  ],
+  "source": "ERR, Elu24, Yle, Al Jazeera, LSM, RTV SLO",
+  "ticker": [
+    "Eesti majandus kasvas kolmandas kvartalis 3,2 protsenti",
+    "Rootsi parlament kinnitas Ulf Kristerssoni peaministriks",
+    "Tallinna Sadama uueks juhatuse esimeheks saab Margus Vihman",
+    "Teise sambaga soovib uuesti liituda ligi 9000 inimest",
+    "Üle 110 000 inimese on perearstita",
+    "EKRE avalikustas riigikogu valimiste esinumbrid",
+    "Pedro Sánchez astus valimiskaotuse järel sotsialistide juhi kohalt tagasi",
+    "WSJ: SpaceX ja Tesla lähenevad ühinemistehingule"
+  ]
+}
