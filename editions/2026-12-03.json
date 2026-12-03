@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T05:30:00Z",
+ "label": "Neljapäev, 3. detsember 2026",
+ "questions": [
+  {
+   "cat": "kultuur",
+   "explain": "Kirikmäe viimane kontsert senise nime all on laupäeval Viljandi konservatooriumis. Ta ütles ERR-ile, et esinemised ei paku talle enam rahuldust ja ta ei taha olla „iseenda kahvatu vari”.",
+   "lat": 58.3639,
+   "lon": 25.59,
+   "place": "Viljandi",
+   "prompt": "Muusik Kaido Kirikmäe lõpetab 36 aastat kestnud muusikukarjääri, mis on andnud seitse sooloalbumit ja koostööplaadid Valdur Mikita ning Robert Jürjendaliga. Viimane kontsert toimub laupäeval ühe linna konservatooriumis. Millises linnas? Märgi linn kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://kultuur.err.ee/1610213266/kaido-kirikmae-mulle-ei-meeldiks-olla-iseenda-kahvatu-vari"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Saunaõhu-purkide lugu oli välja mõeldud. Päris lood: belglaste ootamatu „miljonärihetk” ja Sodiaagisosinate nädalaennustus.",
+   "options": [
+    "Üle 350 000 belglase tundis end hetkeks miljonärina ja siis tuli jahmatav tõde",
+    "Soome ettevõte müüb jõulukingiks saunaõhku purgis: esimene partii müüdi läbi tunniga",
+    "See on suure ümberlülituse nädal: võib tulla palju ootamatut"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "Elu24",
+   "type": "fake",
+   "url": "https://elu24.postimees.ee/8592521/ule-350-000-belglase-tundis-end-hetkeks-miljonarina-ja-siis-tuli-jahmatav-tode"
+  },
+  {
+   "answer": 3,
+   "cat": "valis",
+   "explain": "Läti avalik-õiguslik meedia käivitas 2. detsembril tasuta ja reklaamivaba voogedastusplatvormi LSM Telpa, mis koondab Läti Televisiooni ja Läti Raadio sisu ning asendab REplay.lv-d. Nii ütles platvormi juht Krista Luīze Priedīte. Tsitaat on tõlgitud inglise keelest.",
+   "options": [
+    "Baiba Zūzena",
+    "Edgars Rinkēvičs",
+    "Evika Siliņa",
+    "Krista Luīze Priedīte"
+   ],
+   "quote": "LSM Telpa on toode, mille puhul töö ei lõpe selle käivitamisega.",
+   "src": "LSM",
+   "type": "who",
+   "url": "https://eng.lsm.lv/article/features/media/02.12.2026-latvian-public-media-launches-new-streaming-platform.a674307/"
+  },
+  {
+   "answer": 245,
+   "cat": "sise",
+   "decimals": 0,
+   "explain": "Valitsus kutsub lisaõppekogunemisele Okas 26-1 kuni 245 reservväelast. Kogunemine kestab 3.–7. detsembrini.",
+   "max": 2000,
+   "min": 20,
+   "prompt": "Valitsus kutsub reservväelased 3.–7. detsembrini lisaõppekogunemisele Okas 26-1. Kui paljud reservväelased (kuni) kogunemisele kutsutakse?",
+   "src": "ERR",
+   "type": "number",
+   "unit": "reservväelast",
+   "url": "https://www.err.ee/1610213296/valitsus-kutsub-kuni-245-reservvaelast-lisaoppekogunemisele-okas-26-1"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Maardu kultuuri- ja infokeskus teatas, et linna jõulupuu tuled süüdati esimesel advendil, kuid Kellamäe parki toodud suur kuusk ja selle kaunistused ei meeldi paljudele kohalikele.",
+   "headline": "«Nagu pärast orkaani tee äärest leitud.» Maardu elanikud on Kellamäe pargi ___ välimusest šokeeritud",
+   "options": [
+    "mänguväljaku",
+    "jõulukuuse",
+    "purskkaevu",
+    "lumememme"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8593881/fotod-nagu-parast-orkaani-tee-aarest-leitud-maardu-elanikud-on-kellamae-pargi-joulukuuse-valimusest-sokeeritud"
+  },
+  {
+   "answer": 2,
+   "cat": "sise",
+   "explain": "Elroni öise jõulurongi lugu oli välja mõeldud. Päris lood: kiirem numbriliikuvus pani inimesi mobiilioperaatorit vahetama ja emakeeleõpetajad muretsevad eelseisva e-eksami pärast.",
+   "options": [
+    "Kiirem numbriliikuvus pani inimesi ohtralt mobiilioperaatorit vahetama",
+    "Eesti keele õpetajad on mures eelseisva e-eksami pärast",
+    "Elron lisab jõulude ajaks Tallinna–Tartu liinile öise rongi"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://www.err.ee/1610213192/kiirem-numbriliikuvus-pani-inimesi-ohtralt-mobiilioperaatorit-vahetama"
+  },
+  {
+   "answer": 1800,
+   "cat": "valis",
+   "decimals": 0,
+   "explain": "Yle pealkiri: Türgist leiti 1800 aastat vana naist kujutav kuju. Hoolikalt raiutud juuksepatsid ja rõivastus näitavad ajastu kunstioskust.",
+   "max": 10000,
+   "min": 100,
+   "prompt": "Türgist leiti naist kujutav kuju, mille hoolikalt raiutud juuksepatsid ja rõivastus näitavad tolle ajastu kunstioskust. Kui vana on kuju?",
+   "src": "Yle",
+   "type": "number",
+   "unit": "aastat",
+   "url": "https://yle.fi/a/74-20260180"
+  },
+  {
+   "answer": 0,
+   "cat": "kultuur",
+   "explain": "Nii ütles helilooja Tõnis Kaumann, kelle muusikaga ERSO perekontserdi „Salavarandus” libreto kirjutas Indrek Koff. Koos kontserdiga ilmus ka Koffi lasteraamat.",
+   "options": [
+    "Tõnis Kaumann",
+    "Indrek Koff",
+    "Andrus Vaarik",
+    "Risto Joost"
+   ],
+   "quote": "Lastetükk peab olema lõbus, vahelduv ja mürinaga.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://kultuur.err.ee/1610213404/tonis-kaumann-lastetukk-peab-olema-lobus-vahelduv-ja-murinaga"
+  },
+  {
+   "cat": "sise",
+   "explain": "Ööklubi Hall asub Kalamajas Noblessneri piirkonnas ehitusregistri järgi laohoonena. Abilinnapea Tiit Terigu sõnul on käitaja päästeameti tuvastatud puudused kõrvaldanud.",
+   "lat": 59.4497,
+   "lon": 24.7285,
+   "place": "Noblessner (Kalamaja), Tallinn",
+   "prompt": "Õiguskantsleri asetäitja Olari Koppel nõuab Tallinnalt aru, miks laohoones tegutsev ööklubi Hall on saanud aastaid elanike kaebustest hoolimata tegutseda. Linn alustas järelevalvemenetlust juba neli aastat tagasi. Millises Põhja-Tallinna sadamapiirkonnas klubi asub? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610213350/oiguskantsler-uuris-tallinnalt-ooklubi-hall-larmi-ja-ohutuse-kohta"
+  },
+  {
+   "answer": 3,
+   "cat": "valis",
+   "explain": "Norra valitsev Tööpartei ei esitanud uuesti 42-aastast komitee esimeest Jørgen Watne Frydnesi, vaid teoloog Sturla Johan Staalsetti. Artikli järgi pole esimehe tagasivalimisest auhinna 125-aastase ajaloo jooksul kordagi keeldutud. Pealkiri on tõlgitud sloveeni keelest.",
+   "headline": "Vapustus Nobeli komitees: Norra valitsuspartei vahetas esimehe välja ___ vastu",
+   "options": [
+    "diplomaadi",
+    "ajaloolase",
+    "juristi",
+    "teoloogi"
+   ],
+   "src": "RTV SLO",
+   "type": "blank",
+   "url": "https://www.rtvslo.si/svet/evropa/pretres-v-nobelovem-odboru-norveska-vladajoca-stranka-predsednika-zamenjala-s-teologom/802070"
+  },
+  {
+   "answer": 2,
+   "cat": "meelelahutus",
+   "explain": "Nii kirjutas tšellist ja riigikogu kandidaat Silvia Ilves pärast ETV poliitikasaadet „Impulss”, kus ta istus stuudios koos Jonatan Vseviovi, Kaimo Kuuse, Urmas Suklese ja Martin Mölderiga. Saade ajas netirahva kihama.",
+   "options": [
+    "Jonatan Vseviov",
+    "Kaimo Kuusk",
+    "Silvia Ilves",
+    "Urmas Sukles"
+   ],
+   "quote": "Rahvas ei vaja ekraanile ainult üheülbalisi elukutselisi kõnelejaid.",
+   "src": "Elu24",
+   "type": "who",
+   "url": "https://elu24.postimees.ee/8593792/impulss-ajas-netirahva-kihama-silvia-ilves-ja-jonatan-vseviov-samas-poliitikasaates-ei-olnud-mu-2026-aasta-bingos"
+  },
+  {
+   "answer": 0,
+   "cat": "sport",
+   "explain": "Tartu maratoni uue distantsi lugu oli välja mõeldud. Päris lood: tänavuse Tallinna poolmaratoni võitja keenialase Vincent Kiptoo dopinguproov osutus positiivseks ja KK Keila alistas Bigbank/Kalevi kahe lisaaja järel 91:89.",
+   "options": [
+    "Tartu maraton saab uuest hooajast 100-kilomeetrise distantsi",
+    "Tallinna poolmaratoni võitja võistlusjärgne dopinguproov osutus positiivseks",
+    "KK Keila sai kahe lisaaja toel jagu Bigbank/Kalevist"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://sport.err.ee/1610213389/tallinna-poolmaratoni-voitja-voistlusjargne-dopinguproov-osutus-positiivseks"
+  },
+  {
+   "answer": 60,
+   "cat": "meelelahutus",
+   "decimals": 0,
+   "explain": "Tiina Park on televisioonis töötanud 60 aastat. Ta teeb kaks korda nädalas aeroobikat ja peab oluliseks head und.",
+   "max": 200,
+   "min": 2,
+   "prompt": "Legendaarne saatejuht Tiina Park saab 3. detsembril 85-aastaseks ja rääkis „Ringvaates” oma hea vormi saladustest. Mitu aastat on ta Elu24 andmetel televisioonis töötanud?",
+   "src": "Elu24",
+   "type": "number",
+   "unit": "aastat",
+   "url": "https://elu24.postimees.ee/8594421/keskkooli-lopus-ma-olin-10-kilogrammi-raskem-85-aastaseks-saav-tiina-park-avaldab-oma-hea-vormi-saladuse"
+  },
+  {
+   "answer": 0,
+   "cat": "sise",
+   "explain": "Rahvusvahelise Strateegiliste Uuringute Instituudi (IISS) uuringu järgi suudaks Eesti Venemaa rünnaku korral NATO abiga hoida enda käes suurema osa oma territooriumist.",
+   "headline": "Uuring: Eesti suudaks NATO abiga suurema osa ___ enda käes hoida",
+   "options": [
+    "territooriumist",
+    "õhuruumist",
+    "rannikust",
+    "piirist"
+   ],
+   "src": "ERR",
+   "type": "blank",
+   "url": "https://www.err.ee/1610213467/uuring-eesti-suudaks-nato-abiga-suurema-osa-territooriumist-enda-kaes-hoida"
+  },
+  {
+   "answer": 1,
+   "cat": "valis",
+   "explain": "Islandi neljapäevase töönädala seadus oli välja mõeldud. Päris lood: UNESCO tunnustas Jeruusalemma beiglit Palestiina kultuuripärandina ja Albaania politsei kasutas valitsusvastastel meeleavaldustel pisargaasi heitmiseks Iisraeli droone.",
+   "options": [
+    "UNESCO tunnustas Jeruusalemma beiglit Palestiina kultuuripärandina",
+    "Islandi parlament kiitis heaks neljapäevase töönädala seaduse",
+    "Albaania kasutas meeleavalduste ohjeldamiseks Iisraeli droone"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts. Pealkirjad on tõlgitud.",
+   "src": "Al Jazeera",
+   "type": "fake",
+   "url": "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage"
+  },
+  {
+   "cat": "kultuur",
+   "explain": "Hermann Talviku looming on väljas Adamson-Ericu muuseumis, mis asub Tallinna vanalinnas Lühikese jala tänaval.",
+   "lat": 59.4369,
+   "lon": 24.7428,
+   "place": "Adamson-Ericu muuseum, Tallinn",
+   "prompt": "Eesti kunstiloo ühe suurima müstiku Hermann Talviku 120. sünniaastapäevale pühendatud näitus „Valguse teel” on avatud Tallinna vanalinnas ühe kunstniku nime kandvas muuseumis. Millises? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://kultuur.err.ee/1610213416/galerii-adamson-ericu-muuseumis-naeb-eesti-kunstiloo-uhe-suurima-mustiku-loomingut"
+  }
+ ],
+ "source": "ERR, Elu24, LSM, RTV SLO, Yle, Al Jazeera",
+ "ticker": [
+  "Jamaica naiskond jahmatas poolfinaalis USA koondist",
+  "Lõuna-Aafrika ujumistäht viis maailmarekordi uude sekundisse",
+  "Kool ja Vitality alustasid tippturniiri kaotusega",
+  "Kreeka plaanib aprillis saata tagasilükatud varjupaigataotlejad Rwandasse",
+  "Moldova kahtlustab vene tehnoloogiettevõtet andmete edastamises Venemaale",
+  "Südalinna teatris esietendub kaks jõululavastust",
+  "Galerii: Estonias algasid ooperi \"Hans ja Grete\" proovid",
+  "Karel Mustmaa värav aitas Cukaricki veerandfinaali"
+ ]
+}
