@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T05:30:00Z",
+ "label": "Reede, 4. detsember 2026",
+ "questions": [
+  {
+   "cat": "sport",
+   "explain": "SK Tapa alistas kodusaalis Põlva Serviti 27:25 – Servitile oli see esimene kaotus pärast 2025. aasta kevadet. Tapa parim oli Kaspar Padjus 7 väravaga.",
+   "lat": 59.2606,
+   "lon": 25.9586,
+   "place": "Tapa",
+   "prompt": "Käsipalli meistriliigas sai seni kaotuseta Põlva Serviti neljapäeval hooaja esimese kaotuse, jäädes võõrsil alla 25:27. Otsustaval hetkel tõrjus kodumeeskonna väravavaht Madis Valk viimasel minutil Tõnis Kase viske. Millise linna klubi Servitit alistas? Märgi linn kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://sport.err.ee/1610214838/sk-tapa-andis-servitile-hooaja-esimese-kaotuse"
+  },
+  {
+   "answer": 1,
+   "cat": "valis",
+   "explain": "Islandi kindlustusnõue oli välja mõeldud. Al Jazeera kirjutas, et 2024. aastal Maduro vastu kandideerinud Edmundo González naasis eksiilist ning et Bitcoin kukkus ligi 14 protsenti murest, et tööstus peab üle minema tugevamatele krüpteerimisstandarditele.",
+   "options": [
+    "Venezuela opositsioonipoliitik Edmundo González naasis eksiilist",
+    "Island kehtestab vulkaanipiirkondade külastajatele kohustusliku kindlustuse",
+    "Bitcoin kukkus krüpteerimisstandardeid puudutavate hoiatuste tõttu"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts. Pealkirjad on tõlgitud.",
+   "src": "Al Jazeera",
+   "type": "fake",
+   "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
+  },
+  {
+   "answer": 2,
+   "cat": "meelelahutus",
+   "explain": "Näitleja Lisette Pomerants kinnitas, et tema suhe tervendaja Andreas Schneideriga on läbi. Paar teatas abiellumisest 6. mail 2022.",
+   "options": [
+    "Liis Lass",
+    "Grete Klein",
+    "Lisette Pomerants",
+    "Kristel Aaslaid"
+   ],
+   "quote": "Sain väga haiget!",
+   "src": "Elu24",
+   "type": "who",
+   "url": "https://elu24.postimees.ee/8594511/ootamatu-lopp-naitleja-lisette-pomerants-ja-tervendaja-andreas-schneider-laksid-lahku"
+  },
+  {
+   "answer": 1,
+   "cat": "sise",
+   "explain": "Peaministri majanduskasvu nõukoja juhi Viljar Arakase sõnul pärinevad paljud looduskaitsepiirangud 1990. aastate metsavarguste ajast ning pidurdavad nüüd maaelu arengut.",
+   "headline": "Arakas: looduskaitsepiirangud pärinevad 1990. aastate ___ ajast",
+   "options": [
+    "maareformi",
+    "metsavarguste",
+    "metsatulekahjude",
+    "erastamise"
+   ],
+   "src": "ERR",
+   "type": "blank",
+   "url": "https://www.err.ee/1610214859/arakas-looduskaitsepiirangud-parinevad-1990-aastate-metsavarguste-ajast"
+  },
+  {
+   "answer": 155000,
+   "cat": "valis",
+   "decimals": 0,
+   "explain": "Luutükk on vähemalt 155 000 aastat vana. Analüüsid ei andnud kindlat vastust, kas sälgud on looduslikud või varajase neandertallase töö; näitus „Ena, dve, tri ... po neandertalsko” on avatud 2027. aasta augustini.",
+   "max": 1000000,
+   "min": 5000,
+   "prompt": "Sloveenias Postojna Notranjski muuseumis on esimest korda näha Uršnja luknja koopast leitud koopakaru luutükk, millel on kaheksa salapärast paralleelset sälku. Vähemalt kui vana see luu on?",
+   "src": "RTV SLO",
+   "type": "number",
+   "unit": "aastat",
+   "url": "https://www.rtvslo.si/kultura/dediscina/skrivnostna-kost-jamskega-medveda-iz-ursnje-luknje-prvic-na-ogled/802189"
+  },
+  {
+   "answer": 2,
+   "cat": "sise",
+   "explain": "Päästeameti korstnapõlengute pealkiri oli võlts. ERR kirjutas, et riik koondab huviringide, laagrite ja juhendajate info ühte registrisse ning et tänavu, nagu ka mullu, pole Eestis alustatud ühegi uue tuulepargi ehitust.",
+   "options": [
+    "Riik koondab huviringide info ühte registrisse",
+    "Tänavu pole Eestis alustatud mitte ühegi uue tuulepargi ehitamist",
+    "Päästeamet: tänavu on korstnapõlenguid olnud poole vähem kui mullu"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://www.err.ee/1610214509/riik-koondab-huviringide-info-uhte-registrisse"
+  },
+  {
+   "answer": 1360,
+   "cat": "meelelahutus",
+   "decimals": 0,
+   "explain": "Elu24 andmetel maksis Marco kahe öö eest Grandhotel Schloss Bensbergis 1360 eurot – ta soovis reisida „eriti glamuurselt”.",
+   "max": 15000,
+   "min": 100,
+   "prompt": "Strippar Marco käis luksuspuhkusel Saksamaal Kölni lähedal ja peatus ajaloolises luksushotellis Grandhotel Schloss Bensberg. Kui palju maksis ta kahe öö eest?",
+   "src": "Elu24",
+   "type": "number",
+   "unit": "eurot",
+   "url": "https://elu24.postimees.ee/8593044/klopsud-marmor-samet-ja-kuld-strippar-marco-kais-luksuspuhkusel"
+  },
+  {
+   "cat": "sise",
+   "explain": "„Tonn Üles 2026” peeti Pärnu Koidula gümnaasiumis. Kuni 80 kg poiste seas võitis Karel Kissand, kes surus 85 kg 12 korda.",
+   "lat": 58.3859,
+   "lon": 24.4971,
+   "place": "Pärnu",
+   "prompt": "Ühe Eesti gümnaasiumi spordisaalis peeti kümnendat korda jõuvõistlust „Tonn Üles”, kus poistel tuli lamades surumise või jõutõmbe kordustega kokku tõsta vähemalt 1000 ja tüdrukutel 500 kilo. Võistlus sai alguse 2015. aastal, kui kooli spordisaal avati. Millises linnas see gümnaasium asub? Märgi linn kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610214811/parnu-koidula-gumnaasiumis-toimus-joutostmisvoistlus"
+  },
+  {
+   "answer": 1,
+   "cat": "valis",
+   "explain": "Läti Saeima saatis 63 poolthäälega komisjoni eelnõu, mis keelaks Vene ja Valgevene vilja transiidi Läti raudteel. Vene vilja transiit Läti kaudu on tänavu kasvanud 3,1 korda. Pealkiri on tõlgitud inglise keelest.",
+   "headline": "Saeima kaalub Venemaa vastu karmimate „___” sanktsioonide kehtestamist",
+   "options": [
+    "sõjanafta",
+    "verevilja",
+    "veriteemantide",
+    "varikaubanduse"
+   ],
+   "src": "LSM",
+   "type": "blank",
+   "url": "https://eng.lsm.lv/article/politics/saeima/03.12.2026-saeima-to-consider-imposing-tougher-blood-grain-sanctions-on-russia.a674515/"
+  },
+  {
+   "answer": 3,
+   "cat": "kultuur",
+   "explain": "Näitleja Doris Tislar, kes mängib ETV sarjas „Minu kallis ema” ja on teinud kaasa Soome krimisarjas „Ivalo”, ütles saates „OP”, et Hollywoodi ta ei kibele, Euroopas tahaks aga kindlasti teha.",
+   "options": [
+    "Mari Abel",
+    "Ursula Ratasepp",
+    "Liis Lindmaa",
+    "Doris Tislar"
+   ],
+   "quote": "Ma ei oota hüppelauda Hollywoodi.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://kultuur.err.ee/1610214460/doris-tislar-ma-ei-oota-huppelauda-hollywoodi"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Jõululaulu pealkiri oli võlts. Elu24 kirjutas, et Tallinn võtab järgmisel aastal jõuluturu korraldamise enda kätte eesmärgiga hindu langetada, ning uuris, kas RIA kiri kontaktandmete muutmise kohta on ehtne.",
+   "options": [
+    "Tallinna abilinnapea järgmise aasta jõuluturust: meie kindel eesmärk on, et hinnad langeksid",
+    "Eesti populaarseim jõululaul on juba kümnendat aastat järjest sama: kas arvad ära, milline?",
+    "Kas Riigi Infosüsteemi Amet kutsub tõesti inimesi üles oma kontaktandmeid muutma?"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "Elu24",
+   "type": "fake",
+   "url": "https://elu24.postimees.ee/8593183/tallinna-abilinnapea-jargmise-aasta-jouluturust-meie-kindel-eesmark-on-et-hinnad-langeksid"
+  },
+  {
+   "answer": 600,
+   "cat": "majandus",
+   "decimals": 0,
+   "explain": "Tühikülvi avastati ligi 600 hektaril: 384 hektaril polnud saaki kavaski koristada ja 208 hektaril ei kasvatatud köögivilja üldse. Petjad jäävad toetusest ilma ja saavad lisaks karistuse.",
+   "max": 6000,
+   "min": 20,
+   "prompt": "Pärast köögiviljatoetuse suurendamist külvasid mõned taotlejad kevadel põllule vaid veidi seemet, et toetust küsida, ning jätsid põllu seejärel hooletusse. Kui suurel alal PRIA tänavu sellist „tühikülvi” avastas?",
+   "src": "ERR",
+   "type": "number",
+   "unit": "hektarit",
+   "url": "https://www.err.ee/1610214805/tanavu-avastati-tuhikulve-ligi-600-hektaril"
+  },
+  {
+   "answer": 1,
+   "cat": "valis",
+   "explain": "Rahandusministeerium tellis endiselt ministrilt Kari Häkämieselt analüüsi maakondlike liitude tulevase rolli kohta; ühe variandina pakub ta välja nende kaotamise. Tegu on tõlgitud pealkirjaväitega soome keelest.",
+   "options": [
+    "Petteri Orpo",
+    "Kari Häkämies",
+    "Riikka Purra",
+    "Antti Lindtman"
+   ],
+   "quote": "Maakondlike liitude kaotamine on üks võimalik variant.",
+   "src": "Yle",
+   "type": "who",
+   "url": "https://yle.fi/a/74-20260333"
+  },
+  {
+   "answer": 1,
+   "cat": "sport",
+   "explain": "Videokorduste pealkiri oli võlts. ERR kirjutas, et järgmise aasta augusti Ironman Tallinna täispikk distants müüdi esmakordselt välja ning et rahvakrossi karikasarjas on tuleval aastal kaheksa asemel üheksa etappi.",
+   "options": [
+    "Ironman Tallinna täispikk distants müüdi esmakordselt välja",
+    "Käsipalliliit toob meistriliigasse videokordused",
+    "Rahvakrossi Eesti karikavõistlustel sõidetakse tuleval aastal rohkem etappe"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://sport.err.ee/1610214439/ironman-tallinna-taispikk-distants-muudi-esmakordselt-valja"
+  },
+  {
+   "answer": 2,
+   "cat": "meelelahutus",
+   "explain": "The Athleticu andmetel ei plaani valitsev NBA meister New York Knicks külastada Valget Maja, kuigi klubi omanik James Dolan oli president Donald Trumpi kutse juba suvel vastu võtnud.",
+   "headline": "NBA meistermeeskond keeldub ___ kohtumast: klubi omanik oli kutse juba vastu võtnud",
+   "options": [
+    "Obamaga",
+    "Vance'iga",
+    "Trumpiga",
+    "Bideniga"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8593279/nba-meistermeeskond-keeldub-trumpiga-kohtumast-klubi-omanik-oli-kutse-juba-vastu-votnud"
+  },
+  {
+   "cat": "sport",
+   "explain": "Tänuüritus peeti lauluväljakul. Sportlased said 5000 eurot ja nende treenerid 2500 eurot, aasta võistkond 20 000 eurot.",
+   "lat": 59.4433,
+   "lon": 24.7883,
+   "place": "Tallinna lauluväljak",
+   "prompt": "Tallinna linn tunnustas tänuüritusel pealinna aasta sportlasi: parimateks valiti Niina Petrõkina ja Henry Sildaru, aasta võistkonnaks FCI Levadia; avalikkuselt laekus 26 629 häält. Millises Tallinna paigas üritus toimus? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://sport.err.ee/1610214826/tallinna-aasta-sportlasteks-valiti-niina-petrokina-ja-henry-sildaru"
+  }
+ ],
+ "source": "ERR, Elu24, LSM, RTV SLO, Al Jazeera, Yle",
+ "ticker": [
+  "Galerii: Eesti avas Keenias Nairobis suursaatkonna",
+  "Arvo Pärt pälvis Leedu Teeneteordeni komandöri suurristi",
+  "Mardi- ja kadrisantide traditsioon jõudis UNESCO vaimse kultuuripärandi nimekirja",
+  "Times: Briti pataljoni Eestisse tulek lükkub kehva lahinguvalmiduse tõttu edasi",
+  "Tallinna Kiirabi liitub Tallinna Haiglaga, kiirabi töös midagi ei muutu",
+  "Sotsiaalministeerium muudab tasuta psühhiaatri vastuvõtu saatekirjapõhiseks",
+  "Kristjan Tamm pääses Pakistanis üksikmängus veerandfinaali",
+  "Eesti võrkpallikoondis kohtub MM-il valitseva maailmameistriga"
+ ]
+}
