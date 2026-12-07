@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T04:56:42Z",
+ "label": "Esmaspäev, 7. detsember 2026",
+ "questions": [
+  {
+   "cat": "sise",
+   "explain": "Briti ja prantsuse liitlased harjutasid linnalahingut koos maakaitseväega Kose-Uuemõisas Harjumaal.",
+   "lat": 59.205,
+   "lon": 25.1036,
+   "place": "Kose-Uuemõisa",
+   "prompt": "Briti ja prantsuse liitlased harjutasid koos maakaitseväega linnalahingut ühes Harjumaa Kose valla alevikus. Millises? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610217007/kose-uuemoisas-harjutasid-briti-ja-prantsuse-liitlased-koos-maakaitsevaega-linnalahingut"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Saunalaevade lugu oli võlts. Päris lood: Inga Lunge rääkis saates «Hommik Anuga» lahutuse tagamaadest ning Elu24 meenutas Nõukogude spiooni, kes juhtis Briti kuninglikku kunstikogu.",
+   "options": [
+    "Inga Lunge avaldab lahutuse tagamaad, Toomas loodab aga endiselt leppimisele: küll kõik paika loksub, minust paremat pole",
+    "Jõulupeo uus trend: eestlased rendivad peoõhtuks saunalaevu, broneeringud on täis veebruarini",
+    "Nõukogude spioon Briti õukonnas: kuidas kuningliku kunstikogu juht pettis riiki ja kroonitud peasid"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "Elu24",
+   "type": "fake",
+   "url": "https://elu24.postimees.ee/8596346/hommik-anuga-inga-lunge-avaldab-lahutuse-tagamaad-toomas-loodab-aga-endiselt-leppimisele-kull-koik-paika-loksub-minust-paremat-pole"
+  },
+  {
+   "answer": 3130,
+   "cat": "valis",
+   "decimals": 0,
+   "explain": "Jooksja Alisa Vainio sõnul jooksis Stubb Cooperi testis 3130 meetrit. Yle hinnangul on see kõva tulemus.",
+   "max": 10000,
+   "min": 100,
+   "prompt": "Soome president Alexander Stubb paljastas jooksja Alisa Vainiole oma Cooperi testi tulemuse. Mitu meetrit jooksis Stubb 12 minutiga?",
+   "src": "Yle",
+   "type": "number",
+   "unit": "meetrit",
+   "url": "https://yle.fi/a/74-20260924"
+  },
+  {
+   "answer": 2,
+   "cat": "sise",
+   "explain": "Nii ütles Jüri Luik pühapäeval saates „Ukraina stuudio”. Tema sõnul peaks Poola raketid ja droonid juba Ukraina kohal alla tulistama, kuid see on poolakate otsus.",
+   "options": [
+    "Neeme Väli",
+    "Hanno Pevkur",
+    "Jüri Luik",
+    "Martin Herem"
+   ],
+   "quote": "Poola võiks Ukraina kohal Vene raketid alla tulistada.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://www.err.ee/1610217091/luik-poola-voiks-ukraina-kohal-vene-raketid-alla-tulistada"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Tartu Ülikooli arstitudengi Helen Kõpu erakorralise meditsiini eksamile astus sisse president Ülle Madise ja Kõpp palus presidendil ka ise elustamises kaasa lüüa.",
+   "headline": "Helen Kõpu eksamile ilmus president ___: kuna ta seisis täpselt minu kõrval, tegin talle ettepaneku",
+   "options": [
+    "Alar Karis",
+    "Ülle Madise",
+    "Kersti Kaljulaid",
+    "Toomas Hendrik Ilves"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8596420/video-helen-kopu-eksamile-ilmus-president-ulle-madise-kuna-ta-seisis-tapselt-minu-korval-tegin-talle-ettepaneku"
+  },
+  {
+   "cat": "sise",
+   "explain": "Vaidlus käis Aravete kooli õpetajate kvalifikatsiooni üle. Järva vald seljatas ministeeriumi teise astme kohtus.",
+   "lat": 59.1417,
+   "lon": 25.7614,
+   "place": "Aravete",
+   "prompt": "Järva vald võitis teise astme kohtus vaidluse haridus- ja teadusministeeriumiga, mis oli vallale määranud sunniraha ühe alevikukooli õpetajate kvalifikatsiooni pärast. Kus see kool asub? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610217011/jarva-vald-voitis-kohtuvaidluse-ministeeriumiga-aravete-kooli-opetajate-kvalifikatsiooni-ule"
+  },
+  {
+   "answer": 2,
+   "cat": "valis",
+   "explain": "Jaunpilsi meierei ostis maksejõuetuks muutunud Eesti piimaühistult E-Piim Läti ettevõte SIA Jāņa 9, mille ainuomanik on Mārtiņš Bandenieks. Pealkiri on tõlgitud inglise keelest.",
+   "headline": "Jaunpilsi meierei ostis tagasi ___ ettevõte",
+   "options": [
+    "Leedu",
+    "Soome",
+    "Läti",
+    "Eesti"
+   ],
+   "src": "LSM",
+   "type": "blank",
+   "url": "https://eng.lsm.lv/article/economy/business/04.12.2026-jaunpils-dairy-bought-back-by-latvian-company.a674718/"
+  },
+  {
+   "answer": 800,
+   "cat": "majandus",
+   "decimals": 0,
+   "explain": "Kalleimad advendikalendrid maksavad üle 800 euro. Kaubamajas ja Selveris müüakse paljud kalendrid läbi juba novembris.",
+   "max": 2000,
+   "min": 20,
+   "prompt": "Advendikalendrite populaarsus kasvab ja ihaldatumad kaovad riiulilt juba enne esimest adventi. Üle mitme euro maksavad ERR-i andmetel kalleimad advendikalendrid?",
+   "src": "ERR",
+   "type": "number",
+   "unit": "eurot",
+   "url": "https://www.err.ee/1610217008/advendikalendrite-populaarsus-kasvab-kalleimad-maksavad-ule-800-euro"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Nii rääkis Donald Trump 4. detsembril Ronald Reagani presidendiraamatukogus kaitsefoorumil, kuigi 3. novembri vahevalimistel kaotasid vabariiklased kontrolli nii esindajatekoja kui ka senati üle.",
+   "options": [
+    "JD Vance",
+    "Donald Trump",
+    "Marco Rubio",
+    "Mike Johnson"
+   ],
+   "quote": "…meie suurest valimisvõidust 3. novembril.",
+   "src": "Elu24",
+   "type": "who",
+   "url": "https://elu24.postimees.ee/8596412/video-uskumatu-vahetage-ta-juba-valja-trump-tegi-kones-suure-apsaka"
+  },
+  {
+   "answer": 3,
+   "cat": "sport",
+   "explain": "Pühapäevase loosi järel selgus, et 2028. aasta EM-valiksarjas on Eesti vastaseks Norra või Inglismaa. Peatreener Jürgen Henni sõnul oleks Inglismaa väga huvitav väljakutse.",
+   "headline": "Eesti jalgpallikoondis mängib EM-valiksarjas Norra või ___",
+   "options": [
+    "Saksamaaga",
+    "Hispaaniaga",
+    "Hollandiga",
+    "Inglismaaga"
+   ],
+   "src": "ERR",
+   "type": "blank",
+   "url": "https://sport.err.ee/1610217046/eesti-jalgpallikoondis-mangib-em-valiksarjas-norra-voi-inglismaaga"
+  },
+  {
+   "answer": 0,
+   "cat": "valis",
+   "explain": "Norra kunstlume-keeld oli võlts. Päris lood: Iraanis hakkavad naisi mootorrattajuhtideks koolitama ja testima naisohvitserid ja -instruktorid ning Londonis avaldasid inimesed meelt, sest tehisaru võib kaotada töökohti.",
+   "options": [
+    "Norra keelab suusakuurortides öise kunstlume tootmise",
+    "Iraan annab naistele mootorrattajuhiload, kuid nõuab hidžabi kandmist",
+    "Ühendkuningriigi meeleavaldajad nõuavad tehisaru üle suuremat järelevalvet"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts. Pealkirjad on tõlgitud.",
+   "src": "Al Jazeera",
+   "type": "fake",
+   "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab"
+  },
+  {
+   "answer": 2,
+   "cat": "kultuur",
+   "explain": "Nii ütles ansambli I Wear* Experiment muusik Johanna Eenma kultuurisaates „OP”.",
+   "options": [
+    "Mari Kalkun",
+    "Elina Born",
+    "Johanna Eenma",
+    "Kerli Kõiv"
+   ],
+   "quote": "Hea live-kontsert on võrreldav armumisega.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://kultuur.err.ee/1610216815/johanna-eenma-hea-live-kontsert-on-vorreldav-armumisega"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Reedel, 4. detsembril eetris olnud «Rooside sõja» tähtede erisaates mõõtsid jõudu Synne Valtri bänd ja Terminaator.",
+   "headline": "Jaagup Kreemi ja Rene Puura vastused «___» ajasid netirahva korralikult naerma",
+   "options": [
+    "Kuldvillakus",
+    "Rooside sõjas",
+    "Ringvaates",
+    "Pealtnägijas"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8596590/alkohol-jaagup-kreemi-ja-rene-puura-vastused-rooside-sojas-ajasid-netirahva-korralikult-naerma"
+  },
+  {
+   "cat": "sise",
+   "explain": "Tallinna loomaaed asub Veskimetsas, Tallinna lääneosas. Endised direktorid paluvad koondamisteated tagasi võtta.",
+   "lat": 59.4207,
+   "lon": 24.658,
+   "place": "Tallinna loomaaed",
+   "prompt": "Pealinna loomaaia endised direktorid paluvad loomaaial koondamisteated tagasi võtta, sest muudatused seavad ohtu personali, külastajate ja loomade turvalisuse. Märgi loomaaia asukoht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610217073/tallinna-loomaaia-endised-direktorid-paluvad-koondamisteated-tagasi-votta"
+  },
+  {
+   "answer": 58.7,
+   "cat": "valis",
+   "decimals": 1,
+   "explain": "Seaduse vastu hääletas 58,71% ja poolt 41,29% osalejatest; valimisaktiivsus oli üle 49%. Referendumi algatasid ametiühingute keskliidud.",
+   "max": 100,
+   "min": 1,
+   "prompt": "Sloveenias toimunud referendumil kukkus läbi nn interventsiooniseadus. Mitu protsenti hääletanutest oli mitteametlike tulemuste järgi seaduse vastu?",
+   "src": "RTV SLO",
+   "type": "number",
+   "unit": "%",
+   "url": "https://www.rtvslo.si/slovenija/referendumi-2026/referendum-o-intervencijskem-zakonu/kvorum-je-dosezen-intervencijski-zakon-je-padel-41-29-za-in-58-71-proti/802408"
+  },
+  {
+   "answer": 2,
+   "cat": "sise",
+   "explain": "Statistikaameti lugu oli võlts. Päris lood: Prantsuse gümnasistid nõuavad valimisõigust alates 16. eluaastast ning floristide emaks kutsutud Leili Alaoja-Rein rääkis „Prillitoosis” pärjakultuurist.",
+   "options": [
+    "Prantsusmaa noored nõuavad valimisõigust 16. eluaastast",
+    "Eesti pärjakultuuri hoidja: mina lähen oktoobrist alates peast pärjaks",
+    "Statistikaamet hakkab jõulukinkide hinnatõusu eraldi mõõtma"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://www.err.ee/1610216941/prantsusmaa-noored-nouavad-valimisoigust-16-eluaastast"
+  }
+ ],
+ "source": "ERR, Elu24, Yle, Al Jazeera, LSM, RTV SLO",
+ "ticker": [
+  "Väli: Venemaal on järjest raskem rindele uusi sõdureid leida",
+  "USA valitsuse lennuk maandus etteteatamata visiidiks Moskvas",
+  "Verstappen pani emotsionaalse võiduga vormelihooajale ilusa punkti",
+  "Uuel nädalal võib saada maa valgeks",
+  "Aigro pääses MK-sarjas teist korda esikümnesse",
+  "Arheoloogilised leiud viitavad, et keskaegses Eestis võis olla seniarvatust rohkem linnu",
+  "Fääri naised said EM-il ajaloolise võidu",
+  "Johaug jäi maratonidebüüdil olümpianormist kaugele"
+ ]
+}
