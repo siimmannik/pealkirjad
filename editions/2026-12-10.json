@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T04:57:33Z",
+ "label": "Neljapäev, 10. detsember 2026",
+ "questions": [
+  {
+   "cat": "sise",
+   "explain": "Pärnu bussipark ehitati 1960. aastal endise lennuvälja kohale; hiilgeajal töötas seal ligi 500 inimest ning pargis oli 104 bussi ja 60 taksot. Arendaja Sa.met projektijuhi Martin Lemberi sõnul on olemasolevad hooned amortiseerunud ega oma suurt muinsuskaitselist väärtust.",
+   "lat": 58.3859,
+   "lon": 24.4971,
+   "place": "Pärnu",
+   "prompt": "Ühe Eesti linna endise bussipargi alale, kus kunagi asus tsiviillennuväli, kerkib järgmise kümne aasta jooksul uus elurajoon; pool alast avatakse juba järgmisel kevadel avalikkusele Maipargina. Millises linnas? Märgi linn kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610219959/parnu-bussipargi-ala-saab-uue-nao-ja-elu"
+  },
+  {
+   "answer": 1,
+   "cat": "valis",
+   "explain": "Nii rääkis Soome spordiminister Mika Poutala laste vähesest liikumisest: LIITU-uuringu järgi vähenes 9–15-aastaste laste intensiivne liikumine kümne aastaga kolmandiku võrra ja oli 2024. aastal keskmiselt 9 minutit päevas. Tsitaat on tõlgitud soome keelest.",
+   "options": [
+    "Alexander Stubb",
+    "Mika Poutala",
+    "Petteri Orpo",
+    "Antti Häkkänen"
+   ],
+   "quote": "Kui rääkida näiteks Soome julgeolekust, siis võib see mõjutada isegi seda, milline on riigikaitse tase.",
+   "src": "Yle",
+   "type": "who",
+   "url": "https://yle.fi/a/74-20261593"
+  },
+  {
+   "answer": 2,
+   "cat": "meelelahutus",
+   "explain": "Andres Peetsi ja Jana Guzanova raamat «ISU» on juturaamat, milles lood ja retseptid on omavahel põimunud. Esitlus toimus Tallinnas Bestwine Studios.",
+   "headline": "Vaata, kes käisid Andres Peetsi ja Jana Guzanova raamatu «___» esitlusel",
+   "options": [
+    "MAITSE",
+    "NÄLG",
+    "ISU",
+    "AMPS"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8598032/galerii-vaata-kes-kaisid-andres-peetsi-ja-jana-guzanova-raamatu-isu-esitlusel"
+  },
+  {
+   "answer": 2,
+   "cat": "sport",
+   "explain": "22 suure slämmi turniiri võitnud Rafael Nadal ütles ajakirjale Country Life, et kahtleb Novak Djokovici 25. slämmitiitlis. 39-aastane Djokovic jagab praegu rekordit Margaret Courtiga.",
+   "options": [
+    "Roger Federer",
+    "Andy Murray",
+    "Rafael Nadal",
+    "Carlos Alcaraz"
+   ],
+   "quote": "Novak ei jõua 25. slämmitiitlini.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://sport.err.ee/1610219956/nadal-kahtleb-djokovicis-ta-ei-joua-25-slammitiitlini"
+  },
+  {
+   "answer": 1,
+   "cat": "valis",
+   "explain": "Mesinike lugu oli võlts. Päris uudised: Sloveenia parlamendi rahanduskomisjon kiitis heaks riigigarantii Divača–Koperi raudtee teise rööbastee laenudele (kuni 252,4 miljonit eurot) ning aasta parimateks parasportlasteks valiti parajalgrattur Anej Doplihar, vibulaskja Živa Lavrinc ja ratastoolikorvpallikoondis.",
+   "options": [
+    "Anej Doplihar, Živa Lavrinc ja ratastoolikorvpallurid on 2026. aasta parimad parasportlased",
+    "Sloveenia mesinikud kogusid tänavu viimase kümnendi suurima meesaagi",
+    "Rahanduskomisjon andis rohelise tule riigigarantiile Divača–Koperi raudtee paralleelse rööbastee jaoks"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts. Pealkirjad on tõlgitud.",
+   "src": "RTV SLO",
+   "type": "fake",
+   "url": "https://www.rtvslo.si/gospodarstvo/odbor-za-finance-prizgal-zeleno-luc-drzavnemu-porostvu-za-vzporedni-tir-proge-divaca-koper/802749"
+  },
+  {
+   "answer": 15,
+   "cat": "sport",
+   "decimals": 0,
+   "explain": "Bildi teatel hindab Werder Heina 15 miljoni euro väärtuseks. Heina leping Werderiga kehtib 2030. aastani.",
+   "max": 100,
+   "min": 1,
+   "prompt": "Inglismaa klubide huviorbiiti tõusnud Eesti koondise väravavahile Karl Jakob Heinale on Werder Bremen Bildi andmetel külge riputanud kopsaka hinnalipiku. Mitu miljonit eurot?",
+   "src": "ERR",
+   "type": "number",
+   "unit": "miljonit eurot",
+   "url": "https://sport.err.ee/1610219992/inglismaa-klubide-huviorbiiti-tousnud-heinale-riputati-kulge-kopsakas-hinnalipik"
+  },
+  {
+   "cat": "sise",
+   "explain": "Paide sai riigieelarvest lisaraha riigikogu liikme Kersti Sarapuu toel. Linnavolikogu esimehe Priit Põderi sõnul on raha toomine Paidesse väga hea.",
+   "lat": 58.8856,
+   "lon": 25.5572,
+   "place": "Paide",
+   "prompt": "Ühe Kesk-Eesti linna poliitikutele tuli üllatusena, et järgmise aasta riigieelarvest tuleb linnale 700 000 eurot: 400 000 eurot Sillaotsa kalmistu uuele tavandihoonele ja ülejäänu muusikakooli jaoks ostetud hoone renoveerimiseks. Millisesse linna? Märgi linn kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610219938/paide-poliitikute-jaoks-tuli-riigieelarvest-700-000-euro-saabumine-ullatusena"
+  },
+  {
+   "answer": 2,
+   "cat": "meelelahutus",
+   "explain": "Jõuluvanade rendihindade lugu oli võlts. Päris lood olid astroloog Margit Korbe nädala sodiaagisosinad ja videolugu Põhja-Korea uutest grillrestoranidest.",
+   "options": [
+    "Nädalalõpp toob midagi mõnusat: enne aga võivad emotsioonid laperdada",
+    "Põhja-Korea paradoks: uued uhked grillrestoranid, kuid miljonid nälgivad",
+    "Jõuluvanade rendihinnad tõusid tänavu rekordkõrgele: tunnitasu küündib saja euroni"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "Elu24",
+   "type": "fake",
+   "url": "https://elu24.postimees.ee/8596846/video-pohja-korea-paradoks-uued-uhked-grillrestoranid-kuid-miljonid-nalgivad"
+  },
+  {
+   "answer": 1,
+   "cat": "majandus",
+   "explain": "Eestlased ostavad üha enam kinnisvara Lõuna-Hispaaniasse Costa del Soli piirkonda. Merlis Homesi asutaja Merlis Jusupovi hinnangul on eestlasi seal päris mitu tuhat.",
+   "headline": "Eestlased soetavad ___ üha enam kinnisvara",
+   "options": [
+    "Portugalis",
+    "Hispaanias",
+    "Itaalias",
+    "Kreekas"
+   ],
+   "src": "ERR",
+   "type": "blank",
+   "url": "https://www.err.ee/1610219875/eestlased-soetavad-hispaanias-uha-enam-kinnisvara"
+  },
+  {
+   "answer": 7.2,
+   "cat": "valis",
+   "decimals": 1,
+   "explain": "Al Jazeera teatel müüdi kleit koos tasudega veidi alla 7,2 miljoni dollari eest, mis on maailmarekord.",
+   "max": 50,
+   "min": 0.5,
+   "prompt": "Printsess Diana must siidist nn kättemaksukleit müüdi oksjonil maailmarekordilise hinnaga. Mitme miljoni dollari eest (koos tasudega)?",
+   "src": "Al Jazeera",
+   "type": "number",
+   "unit": "miljonit dollarit",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record"
+  },
+  {
+   "answer": 2,
+   "cat": "meelelahutus",
+   "explain": "Nii ütles Madle Lippus, kes sattus Riina Solmaniga Facebookis sõnasõtta Tallinna lasteaiatasude üle; arutelu sai alguse üksikvanemate lasteaiatasudest.",
+   "options": [
+    "Riina Solman",
+    "Kristina Kallas",
+    "Madle Lippus",
+    "Liina Kersna"
+   ],
+   "quote": "Sotsiaalmeedias sõnasõdade pidamine ei ole minu jaoks kindlasti eelistatud viis suhtlemiseks.",
+   "src": "Elu24",
+   "type": "who",
+   "url": "https://elu24.postimees.ee/8598240/sonasoda-madle-mida-sa-siin-kurjustad-tallinna-lasteaiatasud-ajasid-poliitikud-omavahel-tulli"
+  },
+  {
+   "cat": "sport",
+   "explain": "Rõuge vald annab Haanja puhke- ja spordikeskuse uue haldaja kätte, et sellest saaks aastaringne spordi- ja vaba aja veetmise koht.",
+   "lat": 57.7189,
+   "lon": 27.0522,
+   "place": "Haanja",
+   "prompt": "Rõuge vald soovib anda ühe Võrumaa puhke- ja spordikeskuse 20 aastaks tasuta uue haldaja kätte, kes kannaks ka ülalpidamiskulud. Kus see keskus asub? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610219804/rouge-vald-annab-haanja-spordikeskuse-uue-haldaja-katesse"
+  },
+  {
+   "answer": 1,
+   "cat": "valis",
+   "explain": "Läti keskstatistikabüroo andmetel oli 2026. aasta kolmandas kvartalis 19 700 vaba töökohta, neist 10 600 erasektoris ja 9100 avalikus sektoris. Pealkiri on tõlgitud inglise keelest.",
+   "headline": "Lätis on peaaegu ___ vaba töökohta",
+   "options": [
+    "5000",
+    "20 000",
+    "50 000",
+    "100 000"
+   ],
+   "src": "LSM",
+   "type": "blank",
+   "url": "https://eng.lsm.lv/article/economy/employment/09.12.2026-nearly-20000-job-vacancies-in-latvia.a675426/"
+  },
+  {
+   "answer": 1,
+   "cat": "kultuur",
+   "explain": "Von Krahli lavastaja Karl Birnbaum lavastab Häirekeskusesse tehtud päris kõnede põhjal etenduse „Kodurahu”, mis esietendub 14. detsembril Harju maakohtu saalis. Käsikirja kirjutas Eero Epner.",
+   "options": [
+    "Eero Epner",
+    "Karl Birnbaum",
+    "Lauri Lagle",
+    "Jaak Prints"
+   ],
+   "quote": "Ei ole vägivaldset meest, vaid meie ühiskond on vägivaldne.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://kultuur.err.ee/1610219776/karl-birnbaum-ei-ole-vagivaldset-meest-vaid-meie-uhiskond-on-vagivaldne"
+  },
+  {
+   "answer": 500000,
+   "cat": "meelelahutus",
+   "decimals": 0,
+   "explain": "Intervjuu on kogunud üle poole miljoni vaatamise. Sander rääkis, et sai kunagi ka ise tüki salapärasest Merivälja objektist ja magas isegi nii, et see oli tal padja all.",
+   "max": 5000000,
+   "min": 10000,
+   "prompt": "Mart Sanderi intervjuu Merivälja ufost Ameerika videoblogis «American Alchemy» lööb maailmas laineid. Üle mitme vaatamise on see Elu24 andmetel kogunud?",
+   "src": "Elu24",
+   "type": "number",
+   "unit": "vaatamist",
+   "url": "https://elu24.postimees.ee/8597295/ule-poole-miljoni-vaatamise-mart-sanderi-intervjuu-ufodest-loob-maailmas-laineid-ta-voiks-olla-uus-bond"
+  },
+  {
+   "answer": 0,
+   "cat": "sise",
+   "explain": "Rahvusraamatukogu lugu oli võlts. Päris uudised: transpordiamet hakkab teede äärde liiklusloendureid paigaldama ja Eesti Teaduste Akadeemia valis juurde viis uut akadeemikut.",
+   "options": [
+    "Rahvusraamatukogu pikendab talvel lahtiolekuaega südaööni",
+    "Transpordiamet hakkab Eesti teede serva liiklusloendureid paigaldama",
+    "Teaduste Akadeemia sai juurde viis akadeemikut"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://www.err.ee/1610219653/transpordiamet-hakkab-eesti-teede-serva-liiklusloendureid-paigaldama"
+  }
+ ],
+ "source": "ERR, Elu24, Yle, Al Jazeera, LSM, RTV SLO",
+ "ticker": [
+  "Meta kaotas kohtuvaidluse EL-i suunatud reklaami keelu üle",
+  "Real alistas väravaterohkes mängus Arsenali",
+  "Christian Eriksen lõpetab sportlaskarjääri",
+  "Neljapäeval sajab nii vihma kui ka lörtsi",
+  "Spotify koondab 400 töötajat",
+  "Harno senine juht teisel ametiajal ei jätka",
+  "NBA kavatseb laieneda Las Vegasesse",
+  "Taristuettevõtted investeerivad aina rohkem võimalike rünnakute kaitsesse"
+ ]
+}
