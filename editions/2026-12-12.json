@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T07:00:20+02:00",
+ "label": "Laupäev, 12. detsember 2026",
+ "questions": [
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Haapsalu filmivõtete lugu oli välja mõeldud. Päris lood: The Suni vahendusel kirjutas Elu24 Melania Trumpi kuldsest pükskostüümist ning teine lugu rääkis naisest, kes väitis, et suudab talve läbi magada nagu karu.",
+   "options": [
+    "The Sun: Melania Trump säras kuldses pükskostüümis nagu Oscari-kujuke",
+    "Hollywoodi jõulufilmi võtted tõid Haapsalu vanalinna lumekahurid ja sajad statistid",
+    "Kas inimene suudab magada kogu talve nagu karu? Üks naine tõestas, et see on võimalik"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "Elu24",
+   "type": "fake",
+   "url": "https://elu24.postimees.ee/8599319/hinnaline-komplekt-the-sun-melania-trump-saras-kuldses-pukskostuumis-nagu-oscari-kujuke"
+  },
+  {
+   "cat": "kultuur",
+   "explain": "Tegu on Toompeal asuva Tallinna Toomkirikuga. Toompraost Arho Tuhkru sõnul on vana pühakoja üks ülesanne näidata vägevust, suurust ja ülevust.",
+   "lat": 59.4372,
+   "lon": 24.7393,
+   "place": "Tallinna Toomkirik",
+   "prompt": "„Aktuaalne kaamera“ käis vaatamas, kuidas ühe Tallinna ajaloolise pühakoja võlvlagesid saab nüüd imetleda ka pealtpoolt: põrandast võlvideni on veidi üle 23 meetri ning katuseremondi käigus koristati võlvidelt aastakümnete jooksul kogunenud praht. Millise kirikuga on tegu? Märgi see kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610222593/toomkiriku-volvlage-saab-imetleda-ka-pealtpoolt"
+  },
+  {
+   "answer": 2,
+   "cat": "valis",
+   "explain": "Nii ütles Soome maavägede ülem kindralleitnant Pasi Välimäki, kes annab 15. detsembril ameti üle Kari Nisulale. Soome ehitab idapiirile uue kindlustusliini katselõike. Tsitaat on tõlgitud soome keelest.",
+   "options": [
+    "Antti Häkkänen",
+    "Janne Jaakkola",
+    "Pasi Välimäki",
+    "Alexander Stubb"
+   ],
+   "quote": "Ida-Soome võiks olla nagu Butša, kui me oma kaitse eest ei hoolitse.",
+   "src": "Yle",
+   "type": "who",
+   "url": "https://yle.fi/a/74-20259765"
+  },
+  {
+   "answer": 73,
+   "cat": "kultuur",
+   "decimals": 0,
+   "explain": "Komisjon valis viis uut kunstnikupalga saajat 73 esitatud taotluse hulgast.",
+   "max": 1000,
+   "min": 5,
+   "prompt": "Eesti Kunstnike Liidu kokku kutsutud komisjon valis uuteks kunstnikupalga saajateks Grzinichi, Liivrandi, Looduse, Samosoni ja Tammiku. Mitme esitatud taotluse hulgast need viis välja valiti?",
+   "src": "ERR",
+   "type": "number",
+   "unit": "taotlust",
+   "url": "https://kultuur.err.ee/1610222464/uued-kunstnikupalgalised-on-grzinich-liivrand-loodus-samoson-ja-tammik"
+  },
+  {
+   "answer": 3,
+   "cat": "valis",
+   "explain": "Pakalniņa pälvis Hispaanias Aguilar de Campoos peetud 38. rahvusvahelisel lühifilmifestivalil auauhinna Golden Eagle (Kuldkotkas), mis tunnustab silmapaistva filmitegija karjääri. Pealkiri on tõlgitud inglise keelest.",
+   "headline": "Läti režissöör Laila Pakalniņa sai ___ filmiauhinna",
+   "options": [
+    "Prantsuse",
+    "Itaalia",
+    "Portugali",
+    "Hispaania"
+   ],
+   "src": "LSM",
+   "type": "blank",
+   "url": "https://eng.lsm.lv/article/culture/culture/11.12.2026-latvian-director-laila-pakalnina-gets-spanish-cinema-award.a675710/"
+  },
+  {
+   "answer": 0,
+   "cat": "sport",
+   "explain": "Nii ütles maletaja Kaido Külaots pärast seda, kui usbekk Javohir Sindarov võitis Šveitsis peetud tiitlimatši Gukesh Dommaraju vastu ja tõusis uueks maailmameistriks.",
+   "options": [
+    "Kaido Külaots",
+    "Ottomar Ladva",
+    "Meelis Kanep",
+    "Jaan Ehlvest"
+   ],
+   "quote": "Varsti räägime Sindarovist kui absoluutselt parimast maletajast.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://sport.err.ee/1610222506/kulaots-varsti-raagime-sindarovist-kui-absoluutselt-parimast-maletajast"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Neljapäeva õhtul jäi Tallinnas Pelgurannas linnaliinibuss tuisus hätta pärast pööret Kari tänavalt Pelguranna tänavale. Kohalikud läksid appi ja lükkasid bussi ühiselt liikuma.",
+   "headline": "Linnaliinibuss jäi keset tuisku hätta, ___ elanikud ei jäänud käed rüpes vaatama",
+   "options": [
+    "Lasnamäe",
+    "Pelguranna",
+    "Mustamäe",
+    "Kopli"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8599570/sudamlik-hetk-linnaliinibuss-jai-keset-tuisku-hatta-pelguranna-elanikud-ei-jaanud-kaed-rupes-vaatama"
+  },
+  {
+   "answer": 2,
+   "cat": "sise",
+   "explain": "Elroni öiste rongide pealkiri oli välja mõeldud. Päris lood: järgmisest aastast suureneb majanduslikes raskustes inimeste toiduabi 40 eurolt 50 eurole kvartalis ning kaitsevägi arvab reservi pea 500 selle aasta jaanuaris teenistust alustanud ajateenijat.",
+   "options": [
+    "Riigi toiduabi määr suureneb kvartalis 50 euroni",
+    "Kaitsevägi arvab reservi pea 500 ajateenijat",
+    "Elron lisab pühade ajaks sõiduplaani öised rongid Tartusse"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://www.err.ee/1610222441/riigi-toiduabi-maar-suureneb-kvartalis-50-euroni"
+  },
+  {
+   "answer": 250,
+   "cat": "valis",
+   "decimals": 0,
+   "explain": "Plaanide järgi oleks tõmbeliin umbes 250 meetrit pikk ning laskumisel ületataks 55-meetrine kõrguste vahe. Projekti tahetakse ellu viia Interreg Sloveenia–Austria programmi toel.",
+   "max": 5000,
+   "min": 20,
+   "prompt": "Sloveenia Gornja Radgona ja Austria Bad Radkersburgi omavalitsused kavandavad Mura jõe kohale uut piiriülest turismiatraktsiooni – kahe paralleelse rajaga tõmbeliini (zipline'i) Gornja Radgona lossimäelt Austria poolel asuvasse linnaparki. Ligikaudu mitu meetrit pikk see RTV SLO andmetel oleks?",
+   "src": "RTV SLO",
+   "type": "number",
+   "unit": "meetrit",
+   "url": "https://www.rtvslo.si/zabava-in-slog/ture-avanture/nad-muro-med-obema-radgonama-nacrtujejo-novo-cezmejno-turisticno-atrakcijo-jeklenico/803024"
+  },
+  {
+   "cat": "sise",
+   "explain": "Koerad elasid Audrus rendiangaaris. Veterinaari sõnul näevad koerad terved välja, kuid menetlus on veel pooleli; Eesti seadus ei piira, mitu koera võib ühel inimesel olla.",
+   "lat": 58.4104,
+   "lon": 24.3646,
+   "place": "Audru",
+   "prompt": "Pärnumaal rendiangaaris elanud 26 koera, kelle heaolu ja elutingimused on pakkunud meedias kõneainet, viidi paar nädalat tagasi omaniku enda kinnistule. Millises Pärnumaa alevikus angaar asus? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610222341/parnumaal-angaaris-elanud-koerad-joudsid-oma-uude-koju"
+  },
+  {
+   "answer": 0,
+   "cat": "valis",
+   "explain": "Oulu jääraamatukogu lugu oli välja mõeldud. Päris lood: Uutissuomalaise küsitluse järgi on Venemaa naasmise vastu tiitlivõistlustele ligi 90 protsenti soomlastest ning Rovaniemi igluküla juhtkond süüdistab ehituslubade menetlenud ametnikke eksitamises.",
+   "options": [
+    "Oulu avab Soome esimese jääst ehitatud raamatukogu",
+    "USU-küsitlus: soomlased ei taha Venemaad tagasi spordi tiitlivõistlustele",
+    "Rovaniemi iglukülas läks kõik viltu – nüüd räägib ettevõtte juhtkond"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts. Pealkirjad on tõlgitud.",
+   "src": "Yle",
+   "type": "fake",
+   "url": "https://yle.fi/a/74-20262041"
+  },
+  {
+   "answer": 1,
+   "cat": "kultuur",
+   "explain": "12. detsembril astub Estonia kontserdisaalis esimest korda Eestis üles Itaalia juurtega Grammy-võitjast viiuldaja Augustin Hadelich.",
+   "headline": "Eestis esineb esmakordselt Grammyga pärjatud ___ Augustin Hadelich",
+   "options": [
+    "pianist",
+    "viiuldaja",
+    "tšellist",
+    "dirigent"
+   ],
+   "src": "ERR",
+   "type": "blank",
+   "url": "https://kultuur.err.ee/1610222455/eestis-esineb-esmakordselt-grammyga-parjatud-viiuldaja-augustin-hadelich"
+  },
+  {
+   "answer": 20,
+   "cat": "meelelahutus",
+   "decimals": 0,
+   "explain": "Elu24 pealkiri: „Robert Pattinson paljastas, kuidas Bondi-saladus kestis vaid 20 minutit“. Esilinastusel oli ka režissöör Denis Villeneuve, keda Daily Maili teatel on nimetatud 26. Bondi-filmi lavastajaks.",
+   "max": 300,
+   "min": 1,
+   "prompt": "Robert Pattinson kommenteeris filmi „Dune: Part Three“ Londoni esilinastusel ka oma James Bondi rolli. Mitu minutit kestis Elu24 pealkirja järgi tema Bondi-saladus?",
+   "src": "Elu24",
+   "type": "number",
+   "unit": "minutit",
+   "url": "https://elu24.postimees.ee/8599034/video-robert-pattinson-paljastas-kuidas-bondi-saladus-kestis-vaid-20-minutit"
+  },
+  {
+   "answer": 3,
+   "cat": "valis",
+   "explain": "Nii hindas olukorda Merili Arjakas pärast seda, kui Iisraeli endine kaitseväe juhataja Gadi Eisenkot võitis neljapäeval parlamendis hääletuse ja kukutas Benjamin Netanyahu ametist.",
+   "options": [
+    "Peeter Espak",
+    "Kristi Raik",
+    "Vladimir Sazonov",
+    "Merili Arjakas"
+   ],
+   "quote": "Netanyahu üritab igal viisil peaministri ametisse naasta.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://www.err.ee/1610222581/merili-arjakas-netanyahu-uritab-igal-viisil-peaministri-ametisse-naasta"
+  },
+  {
+   "answer": 2,
+   "cat": "meelelahutus",
+   "explain": "Jäämuuseumi lugu oli välja mõeldud. Päris lood: Krispy Kreme jagas Ülemiste keskuses tasuta sõõrikuid ja lubab detsembris Tallinnas jagada üle 30 000 sõõriku ning Elu24 tegi otsepildikajastust Jõulugalalt.",
+   "options": [
+    "Eesti ettevõtete suurim pidu Jõulugala sai hoo sisse. Vaata, kes kõik uhkest peost osa võtavad!",
+    "Rahvas tormas tasuta sõõrikute järele! Krispy Kreme meelitas Ülemiste keskusesse rohkelt magusasõpru",
+    "Vanalinna jõuluturul avati jäämuuseum: kujud valmisid 30 tonnist jääst"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "Elu24",
+   "type": "fake",
+   "url": "https://elu24.postimees.ee/8599474/galerii-rahvas-tormas-tasuta-soorikute-jarele-krispy-kreme-meelitas-ulemiste-keskusesse-rohkelt-magusasopru"
+  },
+  {
+   "cat": "kultuur",
+   "explain": "Sadamateater asub Tartus. Tyrfingssoni näidend „Helgur, Johannese poeg“ jutustab matuseäris töötavast isast ja pojast.",
+   "lat": 58.378,
+   "lon": 26.729,
+   "place": "Tartu",
+   "prompt": "Islandi näitekirjaniku Tyrfingur Tyrfingssoni näidend „Helgur, Johannese poeg“ – lugu matuseäris töötavast isast ja pojast – jõuab lavale Sadamateatris. Millises linnas see teater asub? Märgi linn kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://kultuur.err.ee/1610222467/sadamateatris-jouab-lavale-lugu-matusearis-tootavast-isast-ja-pojast"
+  }
+ ],
+ "source": "ERR, Elu24, Yle, LSM, RTV SLO",
+ "ticker": [
+  "Laupäeval jätkub tuisk ja lumesadu",
+  "EL jõudis 22. sanktsioonipaketis kokkuleppele",
+  "Ekspertide hinnangul praeguse seisuga valimiste ausus ja turvalisus ohus pole",
+  "Flora U-19 kohtub UEFA noorteliigas Prantsusmaa klubiga",
+  "Arvo Pärt pälvis Püha Ignatiose ordeni",
+  "Vehklemisrahvas valis parimateks Lehise ja Priinitsa",
+  "Ragnar Sass: Ukrainas on näha, et oleme jõudnud robotite sõtta",
+  "Soome-Eesti põnevik \"Lex Julia\" jõuab kinodesse jaanuari lõpus"
+ ]
+}
