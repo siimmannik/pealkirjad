@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T04:54:32Z",
+ "label": "Pühapäev, 13. detsember 2026",
+ "questions": [
+  {
+   "cat": "kultuur",
+   "explain": "Tartu raekoja platsil toimunud talvisel tantsupäeval tantsiti 14 pärimuslikku tantsu ja osalejaid oli 400 võrra rohkem kui mullu.",
+   "lat": 58.3803,
+   "lon": 26.7225,
+   "place": "Tartu, Raekoja plats",
+   "prompt": "Laupäeval kogunes ühe Eesti linna raekoja platsile üle 2000 rahvatantsija Eestist ja Lätist, et pidada 17. korda talvist tantsupäeva. Millises linnas? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610223019/talvisele-tantsupeole-kogunes-ule-2000-rahvatantsija"
+  },
+  {
+   "answer": 0,
+   "cat": "meelelahutus",
+   "explain": "Jõulukingiuuring oli välja mõeldud. Päriselt kirjutas Elu24, et endise France 24 ajakirjaniku Anne-Isabelle Tolleti raamatut Pyongyangi maratonist kahtlustatakse väljamõeldises ning et Tartu Kammivabrikus peeti laupäeval Arctic Pulse’i talvepidu.",
+   "options": [
+    "Uuring: iga kolmas eestlane ostab jõulukingid alles viimasel nädalal",
+    "Prantsuse ajakirjaniku Põhja-Korea maratoniraamat osutus kahtlaseks väljamõeldiseks",
+    "Tartus toimub laupäeval Arctic Pulse’i talvine suurpidu"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "Elu24",
+   "type": "fake",
+   "url": "https://elu24.postimees.ee/8600261/prantsuse-ajakirjaniku-pohja-korea-maratoniraamat-osutus-kahtlaseks-valjamoeldiseks"
+  },
+  {
+   "answer": 3,
+   "cat": "valis",
+   "explain": "Nii ütles Kataloonia separatistide liider Carles Puigdemont, kui ta naasis pärast aastaid kestnud eksiili Hispaaniasse, kus teda tuli tervitama sadu toetajaid. Tsitaat on tõlgitud inglise keelest.",
+   "options": [
+    "Oriol Junqueras",
+    "Pedro Sánchez",
+    "Salvador Illa",
+    "Carles Puigdemont"
+   ],
+   "quote": "Meie võit ja nende kaotus.",
+   "src": "Al Jazeera",
+   "type": "who",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return"
+  },
+  {
+   "answer": 2,
+   "cat": "sise",
+   "explain": "Isamaa läheb 2027. aasta riigikogu valimistele loosungiga „Eesti võidab Isamaaga!” ja lubab lapse kasvatamise kuluhüvitist, millega riik kataks poole lapse kasvatamise keskmistest kuludest.",
+   "headline": "Isamaa lubab hüvitada peredele ___ lapse kasvatamise kuludest",
+   "options": [
+    "veerandi",
+    "kolmandiku",
+    "pool",
+    "kümnendiku"
+   ],
+   "src": "ERR",
+   "type": "blank",
+   "url": "https://www.err.ee/1610222899/isamaa-lubab-huvitada-peredele-pool-lapse-kasvatamise-kuludest"
+  },
+  {
+   "answer": 1.5,
+   "cat": "valis",
+   "decimals": 1,
+   "explain": "Westerlund jõudis Zelenskõi portreed teha vaid poolteise minutiga, sest Politico videointervjuu venis. Fotograafi sõnul oli Zelenskõi avatud ja optimistlik.",
+   "max": 30,
+   "min": 0.1,
+   "prompt": "Soome fotograaf Juuso Westerlund pildistas Volodõmõr Zelenskõid Helsingis Kämpi hotellis, kuid videointervjuu venis pikaks ja portreede jaoks jäi vähe aega. Mitu minutit jäi Yle andmetel pildistamiseks?",
+   "src": "Yle",
+   "type": "number",
+   "unit": "minutit",
+   "url": "https://yle.fi/a/74-20262029"
+  },
+  {
+   "answer": 1,
+   "cat": "sport",
+   "explain": "Sisesuusahalli lugu oli välja mõeldud. Päriselt kirjutas ERR, et Rally Estonia valiti FIA autasustamisel Shanghais aasta parimaks MM-ralliks ning Mai Brit Teder sai Itaalias Cervinias lumelauakrossi MK-hooaja avaetapil 32. koha.",
+   "options": [
+    "Mai Brit Teder alustas lumelauakrossi MK-hooaega 32. kohaga",
+    "Kääriku spordikeskuses avatakse Eesti esimene sisesuusahall",
+    "Rally Estonia võitis aasta parima WRC-ralli tiitli"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://sport.err.ee/1610222983/rally-estonia-voitis-aasta-parima-wrc-ralli-tiitli"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Elu24 kirjutas, et 72-aastane miljardär Oprah Winfrey pahandas noori, kelle sõnul pole töö ja eraelu võimalik tasakaalus hoida. Forbesi hinnangul on tema varandus 3,4 miljardit dollarit.",
+   "options": [
+    "Martha Stewart",
+    "Oprah Winfrey",
+    "Dolly Parton",
+    "Ellen DeGeneres"
+   ],
+   "quote": "Enne rabele, siis naudi.",
+   "src": "Elu24",
+   "type": "who",
+   "url": "https://elu24.postimees.ee/8599234/72-aastane-miljardar-oprah-pahandas-noori-et-neil-ei-saagi-too-ja-eraelu-tasakaalus-olla-enne-rabele-siis-naudi"
+  },
+  {
+   "cat": "sise",
+   "explain": "Põlva linn sai kauaoodatud jõusaali: kuna vald ja poliitikud olid seda aastaid lubanud, võttis asja lõpuks ette kohalik ettevõte. Saal on avatud 24 tundi ööpäevas.",
+   "lat": 58.0603,
+   "lon": 27.0694,
+   "place": "Põlva",
+   "prompt": "Ühes Kagu-Eesti maakonnakeskuses avas kohalik ettevõte laupäeval kauaoodatud ööpäevaringselt avatud jõusaali, mille rajamist olid poliitikud aastaid lubanud. Millises linnas? Märgi linn kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610223040/polva-linn-sai-kauaoodatud-jousaali"
+  },
+  {
+   "answer": 1,
+   "cat": "valis",
+   "explain": "Sotheby's müüs Pariisis 3,16 miljoni euro eest saabli, mida Napoleon väidetavalt kandis 1800. aastal Marengo lahingus; eksperdid olid oodanud üle viie miljoni euro. Pealkiri on tõlgitud sloveeni keelest.",
+   "headline": "Epohaalne Napoleoni ___ müüdi „vaid” kolme miljoni euro eest",
+   "options": [
+    "kübar",
+    "saabel",
+    "mantel",
+    "kirjutuslaud"
+   ],
+   "src": "RTV SLO",
+   "type": "blank",
+   "url": "https://www.rtvslo.si/zabava-in-slog/zanimivosti/epohalna-napoleonova-sablja-prodana-za-zgolj-tri-milijone-evrov/803094"
+  },
+  {
+   "answer": 118,
+   "cat": "kultuur",
+   "decimals": 0,
+   "explain": "Laupäeval möödus Gustav Ernesaksa sünnist 118 aastat. Ernesaksa stipendiumi pälvis koorijuhtimise tudeng Gustav Talmar, kes juhatab juba kahte koori.",
+   "max": 1000,
+   "min": 20,
+   "prompt": "Tallinna lauluväljakul tähistati laupäeval Gustav Ernesaksa sünniaastapäeva ja kuulutati välja Ernesaksa fondi stipendiumid. Mitu aastat möödus laupäeval Gustav Ernesaksa sünnist?",
+   "src": "ERR",
+   "type": "number",
+   "unit": "aastat",
+   "url": "https://www.err.ee/1610222980/ernesaksa-stipendiumi-palvis-gustav-talmar"
+  },
+  {
+   "answer": 2,
+   "cat": "valis",
+   "explain": "Raamatukogu lugu oli välja mõeldud. Päriselt kirjutas LSM laupäeval, et umbes kolmandik lätlastest hoolitseb lähedase eest ja et mõnes Läti piirkonnas kehtis kollane lumesajuhoiatus.",
+   "options": [
+    "Umbes kolmandik lätlastest on hooldajad",
+    "Kollane lumesajuhoiatus mõnes Läti piirkonnas",
+    "Läti Rahvusraamatukogu kogub digiteerimiseks vanu jõulukaarte"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts. Pealkirjad on tõlgitud.",
+   "src": "LSM",
+   "type": "fake",
+   "url": "https://eng.lsm.lv/article/society/society/12.12.2026-around-a-third-of-latvians-are-carers.a675859/"
+  },
+  {
+   "answer": 3,
+   "cat": "meelelahutus",
+   "explain": "Väidetavalt on William Vallutajast alles vaid reieluu, mille Prantsusmaa kaevab tema 1000. sünniaastapäeva puhul järgmisel aastal üles. William ületas 1066. aastal La Manche'i ja sai Inglismaa esimeseks Normandia kuningaks.",
+   "headline": "Inglise kuninga William Vallutaja 1000. sünniaastapäeva puhul kaevatakse üles tema ___",
+   "options": [
+    "kolju",
+    "mõõk",
+    "kroon",
+    "reieluu"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8600234/inglise-kuninga-william-vallutaja-1000-sunniaastapaeva-puhul-kaevatakse-ules-tema-reieluu"
+  },
+  {
+   "answer": 2,
+   "cat": "valis",
+   "explain": "Soome endine peaminister Sanna Marin rääkis „Ringvaates” oma ametiajast ja raamatust „Lootus sünnib tegudest”. Tema sõnul täitis valitsus 98 protsenti oma programmist.",
+   "options": [
+    "Kaja Kallas",
+    "Magdalena Andersson",
+    "Sanna Marin",
+    "Jacinda Ardern"
+   ],
+   "quote": "Keskendusin oma tööle ja tegin seda hästi.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://eeter.err.ee/1610222812/sanna-marin-keskendusin-oma-toole-ja-tegin-seda-hasti"
+  },
+  {
+   "cat": "sport",
+   "explain": "Eino Niineste nimeline maadlussaal avati Kohtla-Järve spordihoones. Niineste sündis 13. detsembril 1926 ja kasvatas paarkümmend meistersportlast, nende seas Avo Talpase.",
+   "lat": 59.3986,
+   "lon": 27.2731,
+   "place": "Kohtla-Järve",
+   "prompt": "Ühe Ida-Virumaa linna spordihoones avati reedel maadlussaal, mis kannab linna maadluskoolkonna rajaja Eino Niineste nime – see on linna esimene nimeline spordirajatis. Millises linnas? Märgi linn kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://sport.err.ee/1610222905/kohtla-jarvel-avati-eino-niineste-nimeline-maadlussaal"
+  },
+  {
+   "answer": 15,
+   "cat": "meelelahutus",
+   "decimals": 0,
+   "explain": "Selgetel öödel võib sisemaal ja saartel olla 9–15 külmakraadi, pilvisel ajal 3–8. Pühapäev toob mitmele poole lund ja rannikule tuisku.",
+   "max": 60,
+   "min": 1,
+   "prompt": "Sünoptik Kairo Kiitsaku sõnul võivad selged ööd enne nädala keskele oodatavat sula tuua sisemaal ja saartel krõbedat pakast. Kuni mitme külmakraadini võib Elu24 pealkirja järgi külm näpistada?",
+   "src": "Elu24",
+   "type": "number",
+   "unit": "külmakraadi",
+   "url": "https://elu24.postimees.ee/8600365/talv-teeb-spurdi-enne-sula-voib-kulm-napistada-koguni-15-kulmakraadiga"
+  },
+  {
+   "answer": 0,
+   "cat": "sise",
+   "explain": "Rahvusooperi lugu oli välja mõeldud. Päriselt kirjutas ERR, et Keskerakonna Harju- ja Raplamaa nimekirja veab 2027. aasta riigikogu valimistel endine Kaitseliidu ülem Meelis Kiili ning Parempoolsed tutvustasid valimisloosungit „Ainus mõistuse hääl”.",
+   "options": [
+    "Rahvusooper Estonia lisab jõuluetendustele hommikused seansid",
+    "Keskerakonna Harjumaa esinumber riigikogu valimistel on Meelis Kiili",
+    "Parempoolsed lähevad valimistele loosungiga \"Ainus mõistuse hääl\""
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://www.err.ee/1610222818/keskerakonna-harjumaa-esinumber-riigikogu-valimistel-on-meelis-kiili"
+  }
+ ],
+ "source": "ERR, Elu24, LSM, RTV SLO, Yle, Al Jazeera",
+ "ticker": [
+  "Lägreid sai hooaja avavõidu, Kehva 31.",
+  "TalTech kaotas Eesti-Läti liigas kolmandat korda järjest",
+  "Vabatehnikasprindis võidutsesid taas Heggen ja Svahn",
+  "Maailma esinumber Littler alustas MM-i võidukalt",
+  "NBA hooajasisese karika tõstis pea kohale Celtics",
+  "Venemaal said droonitabamuse keemia- ja pooljuhtide tehased",
+  "EL ei jõudnud heitkogustega kauplemise muudatustes kokkuleppele",
+  "FT: Trump süüdistas Zelenskit rahupüüdluste takistamises"
+ ]
+}
