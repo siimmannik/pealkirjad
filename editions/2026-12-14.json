@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T04:57:36Z",
+ "label": "Esmaspäev, 14. detsember 2026",
+ "questions": [
+  {
+   "cat": "sise",
+   "explain": "Pühapäeval tõsteti Sangaste kiriku kullatud tornikukk ja kuul tagasi tornikiivri tippu. Ajakapslitesse pandi ka 22 Eesti sümboolikaga kahe euro münti, mille oli kogunud üks koguduse liige.",
+   "lat": 57.9259,
+   "lon": 26.3336,
+   "place": "Sangaste kirik",
+   "prompt": "Ühe Valgamaa kiriku kullatud tornikukk ja kuul tõsteti pühapäeval tagasi tornikiivri tippu; kahte ajakapslisse pandi sõnumid, tänapäeva elu kirjeldused ja kohaga seotud esemed. Millise kirikuga on tegu? Märgi see kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610223373/sangaste-kiriku-kullatud-tornikukk-ja-kuul-tosteti-tagasi-tornikiivri-tippu"
+  },
+  {
+   "answer": 2,
+   "cat": "valis",
+   "explain": "Ljubljanica jõe ujuv uisuväljak oli välja mõeldud. Päris lood: Tadej Pogačar pälvis Salfordis BBC maailma aasta spordipersooni auhinna ning RTV SLO kirjutas Novo mesto Kandija leiukohast leitud kiivrist ja 1975. aasta muuseumivargusest, mille käigus varastati 106 eset.",
+   "options": [
+    "Pogačar jättis selja taha Antonelli, Gu, Klæbo, Liu ja Sawe ning sai BBC aasta spordipersooniks",
+    "Novo mesto kiiver ja Sloveenia nüüdisajaloo rängim arheoloogiapärandi vargus",
+    "Ljubljana avab talveks Ljubljanica jõel ujuva uisuväljaku"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts. Pealkirjad on tõlgitud.",
+   "src": "RTV SLO",
+   "type": "fake",
+   "url": "https://www.rtvslo.si/sport/kolesarstvo/pogacar-ugnal-antonellija-gu-klaeba-liu-in-saweja-ter-postal-bbc-jeva-sportna-osebnost-leta/803176"
+  },
+  {
+   "answer": 3,
+   "cat": "meelelahutus",
+   "explain": "Nii ütles laulja Rolf Roosalu, kes kolis juunis Tallinnast tagasi kodulinna Tartusse ja nimetab seda oma elu parimaks otsuseks. Ta mängib muusikalis «Kinky Boots» Lolat.",
+   "options": [
+    "Ott Lepland",
+    "Koit Toome",
+    "Tanel Padar",
+    "Rolf Roosalu"
+   ],
+   "quote": "Ära taha olla perfektne, sest sul ei ole mitte kellegagi samastuda.",
+   "src": "Elu24",
+   "type": "who",
+   "url": "https://elu24.postimees.ee/8600560/rolf-roosalu-kolis-tagasi-kodulinna-see-oli-elu-parim-otsus"
+  },
+  {
+   "answer": 2,
+   "cat": "sport",
+   "explain": "Eesti koondise kapten Karol Mets sai 27. novembril näovigastuse ja opereeriti. Saksamaa esiliigas tuli ta Heidenheimi vastu 58. minutil vahetusest väljakule maskiga ning Bochum võitis 4:2.",
+   "headline": "Mets naasis ___ väljakule ja Bochum võitis kolmanda mängu järjest",
+   "options": [
+    "kargudega",
+    "sidemega",
+    "maskiga",
+    "kiivriga"
+   ],
+   "src": "ERR",
+   "type": "blank",
+   "url": "https://sport.err.ee/1610223394/mets-naasis-maskiga-valjakule-ja-bochum-voitis-kolmanda-mangu-jarjest"
+  },
+  {
+   "answer": 16.2,
+   "cat": "valis",
+   "decimals": 1,
+   "explain": "Yle teatel oli võit 16,2 miljonit eurot – suurim loto 55-aastases ajaloos. Võidurida mängiti Kuhmos K-Market Heikuras.",
+   "max": 150,
+   "min": 1,
+   "prompt": "Soome loto ajaloo suurim võit läks laupäevaõhtuse loosimise järel Kuhmosse, kus ainsa seitsme õigega rea mängis keegi kohalikus K-Marketis. Kui suur oli võit miljonites eurodes?",
+   "src": "Yle",
+   "type": "number",
+   "unit": "miljonit eurot",
+   "url": "https://yle.fi/a/74-20262114"
+  },
+  {
+   "answer": 1,
+   "cat": "sise",
+   "explain": "Nii hindas poliitikaanalüütik Tarmo Jüristo Eesti 200 laupäevast otsust riigikogu valimistel mitte osaleda. Tema sõnul ei olnud see välk selgest taevast, vaid punkt pika lause lõpus.",
+   "options": [
+    "Urmas Reinsalu",
+    "Tarmo Jüristo",
+    "Martin Mölder",
+    "Rein Toomla"
+   ],
+   "quote": "Valimistelt kõrvale jäämisega algas ilmselt Eesti 200 lõpu algus.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://www.err.ee/1610223355/juristo-valimistelt-korvale-jaamisega-algas-ilmselt-eesti-200-lopu-algus"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Elu24 käis Helsingi toomkiriku ees Senati väljakul peetaval Tooma jõuluturul (Tuomaan Markkinat), kus pakutakse viskiga riisiputru, porokäristust ja mitme maitsega glögi.",
+   "headline": "Helsingis jõuluturul juba igav ei hakka: viskiga riisipuder, ___ ja glögi igale maitsele",
+   "options": [
+    "lõhesupp",
+    "porokäristus",
+    "karjalapirukas",
+    "heeringavõileib"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8600349/hinnagalerii-helsingis-jouluturul-juba-igav-ei-hakka-viskiga-riisipuder-porokaristus-ja-glogi-igale-maitsele"
+  },
+  {
+   "cat": "sise",
+   "explain": "Juhtum leidis aset ööl vastu pühapäeva Märjamaa vallas: 29-aastane mees kaotas Märjamaa alevis patrullauto üle kontrolli ja sõitis liiklusmärgile. Politsei pidas ta kinni ja alustas kriminaalmenetlust.",
+   "lat": 58.9039,
+   "lon": 24.4306,
+   "place": "Märjamaa",
+   "prompt": "Joobes ja agressiivne mees, keda politsei öösel lumisest metsast otsis, istus tee äärde jäetud lukustamata patrullautosse ja sõitis minema, kuid kaotas ühes Raplamaa alevis juhitavuse ja sõitis liiklusmärgile otsa. Millises alevis? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610223364/joobes-mees-arandas-marjamaal-teda-otsima-tulnud-politseinike-patrullauto"
+  },
+  {
+   "answer": 0,
+   "cat": "valis",
+   "explain": "Läti alistas Soomes Tamperes peetud MM-il 5. koha mängus Slovakkia 5:4, võiduvärava lõi lisaajal Gustavs Griezītis. Pealkiri on tõlgitud inglise keelest.",
+   "headline": "Läti saavutas saalihoki maailmameistrivõistlustel ___ koha",
+   "options": [
+    "viienda",
+    "neljanda",
+    "kuuenda",
+    "kaheksanda"
+   ],
+   "src": "LSM",
+   "type": "blank",
+   "url": "https://eng.lsm.lv/article/culture/sport/13.12.2026-latvia-takes-fifth-place-at-floorball-world-championship.a675957/"
+  },
+  {
+   "answer": 200,
+   "cat": "sise",
+   "decimals": 0,
+   "explain": "Kaevandusala on umbes 200 hektarit. Taotluse järgi jääb 139 000 kuupmeetrit ehk 30,7% kaevandatavast liivast allapoole põhjaveetaset, mistõttu algatajad kardavad põhjavee pärast.",
+   "max": 2000,
+   "min": 10,
+   "prompt": "Kodanikualgatus kutsub Rae valda seisma vastu Kulli II liivakarjäärile, mille jaoks Marina Minerals OÜ taotleb 10 aastaks keskkonnaluba Jõelähtme valla Saha ja Rae valla Kadaka külas. Umbes kui suur on kavandatava kaevandusala pindala?",
+   "src": "ERR",
+   "type": "number",
+   "unit": "hektarit",
+   "url": "https://www.err.ee/1610223229/kulli-ii-liivakarjaari-vastased-kutsuvad-selle-rajamist-ara-hoidma"
+  },
+  {
+   "answer": 0,
+   "cat": "valis",
+   "explain": "Islandi sissepääsutasu lugu oli välja mõeldud. Päris pealkirjad: Indias tabati kaheksa päeva kestnud otsingute järel põgenenud tiiger ning Al Jazeera selgitas, miks Jaapani uus seadus, mis jätab trooni ainult meestele, tekitab proteste.",
+   "options": [
+    "Island hakkab vulkaanipurske vaatajatelt sissepääsutasu küsima",
+    "Põgenenud tiiger tabati Indias pärast kaheksa päeva kestnud jahti",
+    "Miks Jaapani ainult meestele lubatud troonipärimise reeglid proteste tekitavad"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts. Pealkirjad on tõlgitud.",
+   "src": "Al Jazeera",
+   "type": "fake",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india"
+  },
+  {
+   "answer": 16,
+   "cat": "meelelahutus",
+   "decimals": 0,
+   "explain": "Elu24 pealkirja järgi on Egle ja Heiki Nabi abielu kestnud 16 aastat. Mõlemad on pärit Hiiumaalt ja käisid lapsena samas lasteaias.",
+   "max": 60,
+   "min": 1,
+   "prompt": "Personaaltreener Egle Nabi rääkis podcastis «Papsid» abielust Heiki Nabiga – ka vaidlustest ja rasketest valikutest. Mitu aastat on Elu24 pealkirja järgi nende abielu kestnud?",
+   "src": "Elu24",
+   "type": "number",
+   "unit": "aastat",
+   "url": "https://elu24.postimees.ee/8600226/ma-olen-loomu-poolest-pigem-egoistlik-egle-nabi-avab-16-aastat-kestnud-abielu-telgitaguseid-ning-meenutab-abikaasaga-tekkinud-vaidlusi-ja-raskeid-valikuid"
+  },
+  {
+   "answer": 0,
+   "cat": "kultuur",
+   "explain": "Näitleja ja lavastaja Hendrik Toompere ütles saates «Hommik Anuga», et tehisintellekt on ühelt poolt hea tööriist, kuid teiselt poolt võtab meie mälu ära. Detsembri alguses ilmus tema raamat «Suvise tiigi lummuses».",
+   "options": [
+    "Hendrik Toompere",
+    "Linnar Viik",
+    "Elmo Nüganen",
+    "Kristjan Port"
+   ],
+   "quote": "Tehisintellekt võtab meie mälu ära.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://eeter.err.ee/1610222956/hendrik-toompere-tehisintellekt-votab-meie-malu-ara"
+  },
+  {
+   "cat": "kultuur",
+   "explain": "Saare Kaluri endised meremehed kogunesid Kuressaares. Saaremaa merekultuuri seltsi eestvedamisel valminud raamatut trükiti 200 eksemplari, peamiselt meremeestele jagamiseks.",
+   "lat": 58.2526,
+   "lon": 22.4848,
+   "place": "Kuressaare",
+   "prompt": "Endise kalurikolhoosi Saare Kalur juhtumised, kes saatis aastate jooksul Atlandile kalale üle 400 meremehe, jõudsid 24 autori koostatud raamatusse; kokkusaamisele kogunes üle 50 endise meremehe. Millises linnas? Märgi linn kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610223370/saaremaa-kunagise-kalurikolhoosi-juhtumised-joudsid-raamatukaante-vahele"
+  },
+  {
+   "answer": 3,
+   "cat": "meelelahutus",
+   "explain": "Astroloog Margit Korbe nädalahoroskoop 14.–20. detsembriks soovitab Skorpionil vabaneda sõltuvustest ja Amburil endasse uskuda.",
+   "headline": "Skorpionil on ülim aeg ___ vabaneda, Ambur peab endasse uskuma",
+   "options": [
+    "võlgadest",
+    "hirmudest",
+    "minevikust",
+    "sõltuvustest"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8600473/nadalahoroskoop-skorpionil-on-ulim-aeg-soltuvustest-vabaneda-ambur-peab-endasse-uskuma"
+  },
+  {
+   "answer": 1,
+   "cat": "sise",
+   "explain": "Eesti Panga piparkoogimündi lugu oli välja mõeldud. Päris lood: Eesti Rahvusliberaalid – Vabaerakond kinnitas, et osaleb 2027. aasta märtsi riigikogu valimistel, ning ERR kirjutas USA autotootja Fordi taandumisest Saksamaalt.",
+   "options": [
+    "Vabaerakond teatas, et osaleb valimistel",
+    "Eesti Pank laseb jõuludeks ringlusse piparkoogimotiiviga kahe euro mündi",
+    "USA autotootja Ford taandub Saksamaalt"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://www.err.ee/1610223439/vabaerakond-teatas-et-osaleb-valimistel"
+  }
+ ],
+ "source": "ERR, Elu24, Yle, Al Jazeera, LSM, RTV SLO",
+ "ticker": [
+  "Nädal algab lumesajuga",
+  "Hussarid unistavad olümpiapiletist: head aastad on veel ees",
+  "Neli väravat löönud Arsenal kindlustas esikohta",
+  "Kotsar tegi Yokohama eest järjekordse kaksikduubli",
+  "Käsipalli karikavõistlustel võidutsesid Põlva Serviti ja Mistra",
+  "Iraani teatel sõitis Hormuzi väinas viis tankerit meremiini otsa",
+  "Kolonel Tõniste: staabiülema avalik ettekanne Putinile oli näitemäng",
+  "Kanada sõlmis Indiaga kaubandusleppe"
+ ]
+}
