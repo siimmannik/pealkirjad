@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T04:55:01+00:00",
+ "label": "Teisipäev, 15. detsember 2026",
+ "questions": [
+  {
+   "cat": "sise",
+   "explain": "Uus trammipeatus avati Tallinnas Ülemistel ja kannab Ülemiste jaama nime. Tunnel ühendab T1 keskuse ala Ülemiste linnakuga ja viib Suur-Sõjamäe tänavale.",
+   "lat": 59.4233,
+   "lon": 24.7961,
+   "place": "Ülemiste jaam",
+   "prompt": "Tallinnas avati uus trammipeatus ja 32 meetri pikkune raudteealune tunnel jalakäijatele ja jalgratturitele; peatus asub ehitatava Rail Balticu Linda terminali põhjaväljaku servas. Millise raudteejaama juures? Märgi koht kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610224111/tallinnas-ulemistel-avati-uus-trammipeatus-ja-raudteealune-tunnel"
+  },
+  {
+   "answer": 1,
+   "cat": "meelelahutus",
+   "explain": "Talisuplejate jõuluujumise lugu oli välja mõeldud. Päris lood rääkisid Londonis tähelepanu pälvinud Eesti ohvitserist ja astronoomidest, kes otsisid galaktikaparvedest tulnukate jälgi.",
+   "options": [
+    "Britid kiidavad üksmeelselt: Eesti ohvitser Londoni südalinnas jättis uhke mulje",
+    "Lumetorm ei heidutanud: sajad talisuplejad kogunesid Pirita randa jõuluujumisele",
+    "Astronoomid uurisid läbi kaks triljonit tähte: kas tulnukad peituvad galaktikaparvedes?"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "Elu24",
+   "type": "fake",
+   "url": "https://elu24.postimees.ee/8600998/britid-kiidavad-uksmeelselt-eesti-ohvitser-londoni-sudalinnas-jattis-uhke-mulje"
+  },
+  {
+   "answer": 2,
+   "cat": "valis",
+   "explain": "Soome president Alexander Stubb vastas G20 tippkohtumisel Floridas Fox Newsile küsimusele, kas Putin mõistab olukorda rindel. Stubbi sõnul kannab Venemaa rindel raskeid kaotusi. Tsitaat on tõlgitud soome keelest.",
+   "options": [
+    "Petteri Orpo",
+    "Jonas Gahr Støre",
+    "Alexander Stubb",
+    "Mark Rutte"
+   ],
+   "quote": "Seda on väga raske öelda. Kõik sõltub sellest, kui hästi tema sõjaväejuhtkond teda kursis hoiab.",
+   "src": "Yle",
+   "type": "who",
+   "url": "https://yle.fi/a/74-20262373"
+  },
+  {
+   "answer": 11,
+   "cat": "sise",
+   "decimals": 0,
+   "explain": "Politsei tabas nädalavahetusel 11 ebaseaduslikku sisserändajat.",
+   "max": 150,
+   "min": 1,
+   "prompt": "Politsei tabas nädalavahetusel Eestis ebaseaduslikke sisserändajaid; ERR-i andmetel on rändesurve Lätis vähenenud, kuid Eestisse jõuab neid endiselt. Mitu ebaseaduslikku sisserändajat politsei nädalavahetusel tabas?",
+   "src": "ERR",
+   "type": "number",
+   "unit": "inimest",
+   "url": "https://www.err.ee/1610224235/politsei-tabas-nadalavahetusel-11-ebaseaduslikku-sisserandajat"
+  },
+  {
+   "answer": 2,
+   "cat": "meelelahutus",
+   "explain": "Live Nation teatas 14. detsembril, et Pitbull esineb 10. augustil 2027 Tallinna lauluväljakul. Tema Riia kontsert jäi tänavu suvel päev enne toimumist ära, sest lava ehitamisel tekkisid tehnilised probleemid.",
+   "headline": "Riias nägemata jäänud ___ tuleb Tallinna",
+   "options": [
+    "Shakira",
+    "Enrique Iglesias",
+    "Pitbull",
+    "Jennifer Lopez"
+   ],
+   "src": "Elu24",
+   "type": "blank",
+   "url": "https://elu24.postimees.ee/8600901/roomusonum-fannidele-riias-nagemata-jaanud-pitbull-tuleb-tallinna"
+  },
+  {
+   "answer": 1,
+   "cat": "sise",
+   "explain": "Nii vastas Reformierakonna peaministrikandidaadiks valitud Urmas Paet küsimusele, kas ta kandideerib ka erakonna esimeheks.",
+   "options": [
+    "Kristen Michal",
+    "Urmas Paet",
+    "Hanno Pevkur",
+    "Jürgen Ligi"
+   ],
+   "quote": "Minu otsus sõltub sellest, kuidas valimistel läheb.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://www.err.ee/1610224294/paet-erakonna-juhi-kohast-minu-otsus-soltub-sellest-kuidas-valimistel-laheb"
+  },
+  {
+   "answer": 1,
+   "cat": "valis",
+   "explain": "Keenia ujuva päikesepargi lugu oli välja mõeldud. Päris lood: USA ja India kaubandusleping, mille järgi ostab India viie aasta jooksul 500 miljardi dollari eest kaupu, ning Küprosel lõhutud krüptopettus.",
+   "options": [
+    "USA ja India teatasid G20 tippkohtumisel kaubanduslepingust",
+    "Keenia avab Aafrika suurima ujuva päikesepargi",
+    "Küprose operatsioon lõhkus 48 miljoni euro suuruse krüptopettuse, millel on 2600 ohvrit"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts. Pealkirjad on tõlgitud.",
+   "src": "Al Jazeera",
+   "type": "fake",
+   "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+  },
+  {
+   "cat": "sise",
+   "explain": "Kahjumis on Põhja-Sakala vallale kuuluv Suure-Jaani Tervisekoja veekeskus. Mulgi valla Abja vee- ja saunakeskus katab seevastu oma igapäevased püsikulud.",
+   "lat": 58.533,
+   "lon": 25.467,
+   "place": "Suure-Jaani",
+   "prompt": "Ühe Viljandimaa väikelinna tervisekoja veekeskus lõpetab aasta 100 000-eurose kahjumiga; Põhja-Sakala vald kaalub selle päästmiseks personalikulude kokkuhoidu ja piletihinna langetamist. Millises linnas? Märgi linn kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610224091/suure-jaani-veekeskus-lopetab-aasta-100-000-eurose-kahjumiga"
+  },
+  {
+   "answer": 31,
+   "cat": "meelelahutus",
+   "decimals": 0,
+   "explain": "Pealkiri ütleb «Reisile sinuga» 31 aastat hiljem: Maire Aunaste aitas paari kokku viia 1995. aastal. Paaril on maakodu Almería lähedal.",
+   "max": 300,
+   "min": 3,
+   "prompt": "Tuuli ja Peeter Prangli kohtusid Maire Aunaste saates «Reisile sinuga» ning abiellusid kaks aastat hiljem; nüüd kutsusid nad endise saatejuhi Hispaaniasse oma maakoju. Mitu aastat on Elu24 pealkirja järgi saatest möödas?",
+   "src": "Elu24",
+   "type": "number",
+   "unit": "aastat",
+   "url": "https://elu24.postimees.ee/8601147/reisile-sinuga-31-aastat-hiljem-maire-aunaste-kais-saates-kohtunud-paariga-reisil"
+  },
+  {
+   "answer": 1,
+   "cat": "majandus",
+   "explain": "Euroopa Keskpank valis välja uute eurode kujunduse.",
+   "headline": "Euroopa Keskpank valis välja uute eurode ___",
+   "options": [
+    "trükikoja",
+    "kujunduse",
+    "mõõdud",
+    "kaitseelemendid"
+   ],
+   "src": "ERR",
+   "type": "blank",
+   "url": "https://www.err.ee/1610224273/euroopa-keskpank-valis-valja-uute-eurode-kujunduse"
+  },
+  {
+   "answer": 132,
+   "cat": "valis",
+   "decimals": 0,
+   "explain": "LSM-i andmetel oli esmaspäeval, 14. detsembril kella 18-ks kogutud 132 020 eurot. Raha läheb nende inimeste toetamiseks, kel on eriti suur enesevigastamise risk.",
+   "max": 2000,
+   "min": 10,
+   "prompt": "Läti avalik-õigusliku meedia heategevusmaraton «Dod pieci!» («High Five!») kogus raha Ziedot.lv kaudu vaimse tervise toetuseks. Mitu tuhat eurot oli kolme päevaga, esmaspäeva õhtuks, kogutud?",
+   "src": "LSM",
+   "type": "number",
+   "unit": "tuhat eurot",
+   "url": "https://eng.lsm.lv/article/society/society/14.12.2026-high-five-raises-132-thousand-euros-in-three-days.a676138/"
+  },
+  {
+   "answer": 2,
+   "cat": "sise",
+   "explain": "Loomaaia öiste jalutuskäikude lugu oli välja mõeldud. Päris lood: Sitsiilia linn tahab maffiaturismi trahvidega peatada ja Tallinna kesklinna vene gümnaasium soovib kanda Elfriede Lenderi nime.",
+   "options": [
+    "Sitsiilia linn püüab maffiaturismile rahatrahviga lõppu teha",
+    "Tallinna kesklinna vene gümnaasium soovib võtta Elfriede Lenderi nime",
+    "Tallinna loomaaed avab talveks öised jalutuskäigud"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "ERR",
+   "type": "fake",
+   "url": "https://www.err.ee/1610224303/sitsiilia-linn-puuab-maffiaturismile-rahatrahviga-loppu-teha"
+  },
+  {
+   "answer": 3,
+   "cat": "valis",
+   "explain": "Sloveenia valitsus lõpetas neli aastat kestnud hinnaregulatsiooni: teisipäevast maksab 95-oktaaniline bensiin 1,523 eurot liitrist (9,5 senti rohkem) ja kolmapäevast määravad müüjad hinnad ise. Pealkiri on tõlgitud sloveeni keelest.",
+   "headline": "Valitsus ei reguleeri enam kütusehindu väljaspool kiirteid. Teisipäeval kallineb bensiin ___ sendi võrra.",
+   "options": [
+    "5",
+    "20",
+    "15",
+    "10"
+   ],
+   "src": "RTV SLO",
+   "type": "blank",
+   "url": "https://www.rtvslo.si/slovenija/vlada-ne-bo-vec-regulirala-cen-pogonskih-goriv-zunaj-avtocest-v-torek-bencin-drazji-za-10-centov/803188"
+  },
+  {
+   "answer": 3,
+   "cat": "sise",
+   "explain": "Nii ütles Mihhail Kõlvart Reformierakonna kohta, kes kuulutas samal päeval oma peaministrikandidaadiks Urmas Paeti.",
+   "options": [
+    "Martin Helme",
+    "Lauri Läänemets",
+    "Kristina Kallas",
+    "Mihhail Kõlvart"
+   ],
+   "quote": "Meie valija ei soovi näha Reformierakonda järgmises valitsuses.",
+   "src": "ERR",
+   "type": "who",
+   "url": "https://www.err.ee/1610224315/kolvart-meie-valija-ei-soovi-naha-reformierakonda-jargmises-valitsuses"
+  },
+  {
+   "answer": 0,
+   "cat": "meelelahutus",
+   "explain": "Telesaate naasmise lugu oli välja mõeldud. Päris lood rääkisid Coopi kliendist, keda üllatasid kollase sildiga hinnad, ja Isamaa valimisreklaamist, mis meenutab Apple’i kultusklippi.",
+   "options": [
+    "Populaarne telesaade naaseb pärast kümneaastast pausi ekraanile: esimene osa jõuab eetrisse jaanuaris",
+    "Coopi klient on poehindadest šokeeritud",
+    "Isamaa vabastab Apple’i kultusklippi meenutavas valimisreklaamis rahva «kollasest udust»"
+   ],
+   "prompt": "Üks pealkiri on välja mõeldud. Leia võlts.",
+   "src": "Elu24",
+   "type": "fake",
+   "url": "https://elu24.postimees.ee/8600944/kollase-sildiga-kallim-coopi-klient-on-poehindadest-sokeeritud"
+  },
+  {
+   "cat": "sise",
+   "explain": "Kaitseväelased paiknevad esialgu Narvas Kreenholmi endises tööstushoones. Alaline linnak peaks valmima 2028. aasta teisel poolel ja mahutama vajadusel kuni 500 kaitseväelast.",
+   "lat": 59.3799,
+   "lon": 28.1913,
+   "place": "Narva",
+   "prompt": "1. jalaväebrigaad paigutab ühte Ida-Virumaa linna esialgu 80 Scoutspataljoni võitlejat, kes paiknevad ajutisel rendipinnal endises tööstushoones; alaline linnak ehitatakse Kadastiku tööstusalale ja läheb maksma 26 miljonit eurot. Millises linnas? Märgi linn kaardil.",
+   "src": "ERR",
+   "type": "map",
+   "url": "https://www.err.ee/1610224288/1-jalavaebrigaad-paigutab-narva-esialgu-80-kaitsevaelast"
+  }
+ ],
+ "source": "ERR, Elu24, Yle, LSM, RTV SLO, Al Jazeera",
+ "ticker": [
+  "Töötukassa järgmise aasta eelarve on miljard eurot",
+  "Õiguskantsler soovitab sõidukite registrist kustutamiseks üleminekuaega",
+  "Tallinn hakkab linna maale rajatud parklate eest kortermajadelt üüri võtma",
+  "Ukraina katsetab rindel tehisintellektil põhinevat uut sõjasüsteemi",
+  "Rahvusvaheline kruiisifirma tellis Turu laevatehaselt veel kaks hiigellaeva",
+  "Lähis-Ida naftatootmine taastus sõjaeelsele tasemele",
+  "Riigikaitse uues arengukavas on rõhk õhukaitsel ja süvalöögivõimel",
+  "Raskustes lihatööstus maadleb endiselt seakatku tagajärgedega"
+ ]
+}
